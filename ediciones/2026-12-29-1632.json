@@ -1,0 +1,284 @@
+{
+ "corte": "2026-12-29T19:32:16+00:00",
+ "modo": "correccion",
+ "temas": [
+  {
+   "id": "adorni",
+   "seccion": "politica",
+   "titulo": "La Justicia inhibió los bienes de Adorni y le prohibió salir del país por una causa de evasión",
+   "rotulo": "Adorni, evasión, López Biscayart",
+   "incluye": "adorni",
+   "excluye": "rial|senado",
+   "horas": 20,
+   "ultimo": "590cda9cdf2e",
+   "hecho_nuevo": "2026-12-29T18:47:00+00:00",
+   "por_que": "Es la noticia más nueva de la tarde y ya está en cuatro diarios. El código todavía no la tenía en ningún tema.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "cuba-onu",
+   "seccion": "internacionales",
+   "titulo": "La ONU pidió frenar la escalada en Cuba y la Argentina respaldó a Estados Unidos",
+   "rotulo": "Cuba, ONU, Estados Unidos",
+   "historias": [
+    "ece731ca1e",
+    "767141bb3d"
+   ],
+   "saca": "milei|cancilleria|escudo de las|wall street|bolsas",
+   "notas": [
+    "12ae1c11df76",
+    "d4ebfcda84de",
+    "bbd5d50df625"
+   ],
+   "ultimo": "12ae1c11df76",
+   "hecho_nuevo": "2026-12-29T18:41:00+00:00",
+   "por_que": "La reunión de la ONU ya pasó: el título cuenta qué dejó. El código tiene el ataque dos veces y con títulos de ayer.",
+   "correcciones": [
+    "repetido",
+    "titulo"
+   ]
+  },
+  {
+   "id": "milei-trump",
+   "seccion": "politica",
+   "titulo": "Milei cena hoy con Trump en Mar-a-Lago, en plena crisis por Cuba",
+   "rotulo": "Milei, Trump, Mar-a-Lago",
+   "historias": [
+    "402fd39b2e",
+    "4d862550e6"
+   ],
+   "notas": [
+    "e5661fa73da7",
+    "eab902ad9500",
+    "3a811bc37357"
+   ],
+   "saca": "camporas?|casero|iglesia|onu\\b|izquierda|movimientos sociales",
+   "ultimo": "3a811bc37357",
+   "por_que": "Es lo que pasa esta noche. Dos temas del código dicen que viaja o que viajará, y llegó a la mañana.",
+   "correcciones": [
+    "repetido",
+    "titulo"
+   ]
+  },
+  {
+   "id": "tormentas",
+   "seccion": "ciudad",
+   "titulo": "Mañana llegan tormentas al AMBA y el jueves baja fuerte la temperatura",
+   "rotulo": "Tormentas, AMBA",
+   "incluye": "(torment|lluvi|clima|tiempo).*(amba|ano nuevo)|amba.*(torment|lluvi|clima)",
+   "excluye": "chaco|cuenca|mendoza|nino|vientos en ano|cena",
+   "horas": 36,
+   "ultimo": "787574e900dd",
+   "por_que": "Cambia el día de mañana de quien vive en el AMBA. El pronóstico de la app también da tormentas para mañana.",
+   "correcciones": [
+    "orden"
+   ]
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "seccion_nombre": "El país",
+   "titulo": "Más de 20.000 desplazados por las inundaciones, con el pico previsto hacia el 10 de enero",
+   "rotulo": "Inundaciones, Litoral, El Niño",
+   "historias": [
+    "220487b33a"
+   ],
+   "incluye": "crecida|inundacion|evacuad",
+   "excluye": "chile|ecuador|bolivia|messi|sumergido|mosquito|river|brasil|nino le gano|maiz",
+   "horas": 24,
+   "saca": "messi|coimbra",
+   "ultimo": "3091ca5d8ff9",
+   "hecho_nuevo": "2026-12-29T19:18:00+00:00",
+   "por_que": "Emergencia en curso. Lo nuevo es cuándo llegaría el pico; el código sigue titulando con la recorrida de Karina Milei.",
+   "correcciones": [
+    "titulo"
+   ]
+  },
+  {
+   "id": "cgt",
+   "seccion": "sindicales",
+   "titulo": "La CGT y el Gobierno acordaron una mesa de diálogo en su primera reunión en tres años",
+   "rotulo": "CGT, Pettovello",
+   "historias": [
+    "e83531dad6"
+   ],
+   "ultimo": "a231c74dc38a",
+   "hecho_nuevo": "2026-12-29T15:37:00+00:00",
+   "por_que": "A la mañana era una reunión por venir; ahora tiene resultado.",
+   "correcciones": []
+  },
+  {
+   "id": "secundaria",
+   "seccion": "ciudad",
+   "seccion_nombre": "Provincia",
+   "titulo": "La Provincia aprobó cambios en la secundaria: habrá un límite de materias pendientes",
+   "rotulo": "Secundaria, Provincia, materias",
+   "incluye": "secundari",
+   "excluye": "resolucion 529|oficinas|fila|crear",
+   "horas": 24,
+   "ultimo": "8ffcd54e1721",
+   "hecho_nuevo": "2026-12-29T16:10:00+00:00",
+   "por_que": "Se votó hoy y le toca a cualquier familia del conurbano con chicos en la secundaria. No era un tema en el código.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "colectivo",
+   "seccion": "ciudad",
+   "titulo": "Aumentan los colectivos en la Ciudad y la Provincia y el subte desde enero",
+   "rotulo": "Colectivos, subte, enero",
+   "notas": [
+    "1815062751a3",
+    "3e017cb73d38",
+    "943ef538ed1f"
+   ],
+   "ultimo": "1815062751a3",
+   "por_que": "Bolsillo de casi todo el AMBA, a tres días. El código lo tiene en el 20 y mezclado con ANSES.",
+   "correcciones": [
+    "orden",
+    "notas_ajenas"
+   ]
+  },
+  {
+   "id": "bancos",
+   "seccion": "ciudad",
+   "titulo": "Los bancos cierran desde el jueves y vuelven a atender el lunes 4",
+   "rotulo": "Bancos, asueto, Año Nuevo",
+   "historias": [
+    "5e0e1df40e"
+   ],
+   "notas": [
+    "f12540fffef6",
+    "ad93dd08bb5c"
+   ],
+   "ultimo": "64779b0b1cb9",
+   "por_que": "Faltan dos días y hay que resolver trámites y efectivo antes.",
+   "correcciones": [
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "afa",
+   "seccion": "futbol",
+   "titulo": "Casación confirmó los procesamientos de Tapia y Toviggino por impuestos de la AFA",
+   "rotulo": "AFA, Tapia, Toviggino",
+   "incluye": "tapia|toviggino|causa afa",
+   "excluye": "premio",
+   "horas": 24,
+   "ultimo": "b93358bc658a",
+   "hecho_nuevo": "2026-12-29T19:10:00+00:00",
+   "por_que": "Recién salió y deja a la conducción de la AFA camino al juicio oral.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "dolar-blue",
+   "seccion": "economia",
+   "titulo": "El juez Lijo ordenó indagar a 79 acusados por las maniobras con el dólar blue",
+   "rotulo": "Dólar blue, Lijo, Piccirillo",
+   "historias": [
+    "f77cbb883a"
+   ],
+   "incluye": "dolar blue.*(indag|maniobra)|rulo",
+   "excluye": "hoy",
+   "horas": 26,
+   "ultimo": "37d6c052b3c9",
+   "hecho_nuevo": "2026-12-29T19:00:00+00:00",
+   "por_que": "A la mañana lo dejé afuera porque era un pedido del fiscal; ahora el juez lo ordenó.",
+   "correcciones": [
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "rio-lujan",
+   "seccion": "otros",
+   "seccion_nombre": "Policiales",
+   "titulo": "Siguen buscando a Facundo Herrera, el joven que cayó al río Luján desde un yate",
+   "rotulo": "Río Luján, San Fernando, Prefectura",
+   "incluye": "rio lujan|facundo herrera",
+   "horas": 30,
+   "ultimo": "d36c4e720d2a",
+   "por_que": "La búsqueda sigue abierta, con siete diarios encima. El código manda todas las notas a «otros».",
+   "correcciones": [
+    "faltaba"
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Marcha · Plaza Italia, 17 h",
+   "fecha": "2026-12-29",
+   "notas": [
+    "b21519c3419d",
+    "b5371093c4ab"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Cortes en el centro porteño",
+   "fecha": "2026-12-29",
+   "notas": [
+    "3b99caf28a71"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Peajes sin efectivo",
+   "fecha": "2027-01-01",
+   "notas": [
+    "211cddf998d8",
+    "a51809205d17",
+    "32529df49dde"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre",
+   "fecha": "2027-01-04",
+   "notas": [
+    "8aeb7bccbbe9"
+   ]
+  }
+ ],
+ "afuera": [
+  [
+   "Causa $LIBRA",
+   "Seis diarios. Son idas y vueltas entre tribunales sin un cambio de fondo; primer suplente."
+  ],
+  [
+   "Ripio",
+   "Seis diarios. Afecta solo a sus usuarios y la empresa dice que no hubo pérdidas. Entra si se confirma lo contrario."
+  ],
+  [
+   "UATRE",
+   "Siete diarios. Pelea interna que ya pasó."
+  ],
+  [
+   "Ciudadanía por inversión",
+   "Le toca a muy poca gente."
+  ],
+  [
+   "«La Toretto»",
+   "Lo nuevo son pedidos de la querella; entra si el tribunal cambia algo."
+  ],
+  [
+   "Villarruel",
+   "La entrevista fue ayer y no hay un hecho nuevo."
+  ],
+  [
+   "Pobreza en la Ciudad",
+   "Dato de ayer, ya estuvo en la edición de la mañana."
+  ],
+  [
+   "Línea 154",
+   "La cuenta un solo diario y sin bajada: no alcanza para saber desde cuándo."
+  ]
+ ]
+}

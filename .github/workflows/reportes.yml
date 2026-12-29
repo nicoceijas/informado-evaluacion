@@ -1,0 +1,25 @@
+name: Reportes
+# Copia cada reporte de Nico a reportes/, para que la próxima edición lo lea.
+on:
+  issues:
+    types: [opened, edited, closed, reopened]
+permissions:
+  contents: write
+concurrency:
+  group: reportes
+  cancel-in-progress: false
+jobs:
+  guardar:
+    if: github.event.issue.user.login == 'nicoceijas'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          N=$(jq -r .issue.number "$GITHUB_EVENT_PATH")
+          mkdir -p reportes
+          jq '.issue | {numero: .number, estado: .state, titulo: .title, cuerpo: .body, creado: .created_at}' "$GITHUB_EVENT_PATH" > "reportes/$N.json"
+          git config user.name informado-bot
+          git config user.email informado-bot@users.noreply.github.com
+          git add reportes && git commit -qm "Reporte #$N" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1

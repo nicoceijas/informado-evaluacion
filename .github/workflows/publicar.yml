@@ -1,0 +1,29 @@
+name: Publicar
+# Publica la app con la última edición. Lo dispara cada edición nueva.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["app/**", "datos/**", ".github/workflows/publicar.yml"]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p _sitio/datos && cp app/* _sitio/ && cp datos/*.json _sitio/datos/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: _sitio}
+      - id: pages
+        uses: actions/deploy-pages@v4
