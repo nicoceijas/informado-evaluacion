@@ -1,0 +1,203 @@
+{
+ "corte": "2026-12-30T14:34:06+00:00",
+ "modo": "correccion",
+ "temas": [
+  {
+   "id": "cuba",
+   "seccion": "internacionales",
+   "titulo": "El Papa pidió un diálogo urgente entre EE.UU. y Cuba; Trump dice que su paciencia «no es ilimitada»",
+   "rotulo": "Cuba, León XIV, Trump",
+   "historias": ["ece731ca1e", "767141bb3d", "185efee5ac"],
+   "saca": "milei|cancilleria|escudo de las|wall street|bolsas|contradiccion permanente|relanzamiento",
+   "notas": ["747a54e43562", "d116a8d7001e", "501ea023b2fd", "af80c98ac661"],
+   "ultimo": "747a54e43562",
+   "hecho_nuevo": "2026-12-30T11:32:00+00:00",
+   "por_que": "El mensaje del Papa es lo nuevo de la mañana y lo cuentan cinco diarios. El código titula con el ataque del lunes, y tiene el asunto en tres temas.",
+   "correcciones": ["repetido", "titulo"]
+  },
+  {
+   "id": "tiempo",
+   "seccion": "ciudad",
+   "titulo": "Alerta por tormentas y viento hoy en el AMBA, y crecida del Río de la Plata a la noche",
+   "rotulo": "Tormentas, Río de la Plata, AMBA",
+   "incluye": "(torment|diluvio|alerta).*(amba|ciudad de buenos aires|caba|en buenos aires)|(amba|caba).*(torment|lluvi|tiempo)|crecida del rio de la plata",
+   "excluye": "cordoba|provincias|departamentos|descuento|martes 29|lunes 28",
+   "horas": 20,
+   "notas": ["d9b228ebeb97"],
+   "ultimo": "9738af1636c9",
+   "por_que": "Cambia el día en el AMBA. Lo nuevo es el aviso de Hidrografía Naval: la crecida se espera para esta noche y la madrugada del jueves.",
+   "correcciones": ["orden", "titulo"]
+  },
+  {
+   "id": "rio-lujan",
+   "seccion": "otros",
+   "seccion_nombre": "Policiales",
+   "titulo": "Hallaron muerto a Facundo Herrera, que había caído de un yate al río Luján; su padre pide justicia",
+   "rotulo": "Río Luján, San Fernando, Prefectura",
+   "incluye": "rio lujan|facundo herrera",
+   "horas": 60,
+   "ultimo": "10305d36bc82",
+   "hecho_nuevo": "2026-12-30T10:22:00+00:00",
+   "por_que": "Lo encontraron esta mañana en San Fernando y ahora habla el padre. Lo cuentan siete diarios y el código sigue sin tener un tema.",
+   "correcciones": ["faltaba"]
+  },
+  {
+   "id": "bancos",
+   "seccion": "ciudad",
+   "titulo": "Hoy es el último día de bancos del año: cierran desde mañana y vuelven a atender el lunes 4",
+   "rotulo": "Bancos, asueto, Año Nuevo",
+   "notas": ["2c0b6b2a8e01", "1b5ba2bacaf4", "ad93dd08bb5c", "8c220c337193", "f12540fffef6", "f0dd1d7325dd"],
+   "ultimo": "2c0b6b2a8e01",
+   "por_que": "Quedan pocas horas para un trámite en ventanilla. Sube por eso. El código lo tiene al final y mezclado con otros servicios.",
+   "correcciones": ["orden", "titulo"]
+  },
+  {
+   "id": "transporte",
+   "seccion": "ciudad",
+   "titulo": "El viernes suben el subte, los peajes y los colectivos de CABA y Provincia; las líneas nacionales, no",
+   "rotulo": "Subte, colectivos, peajes, enero",
+   "historias": ["bc6b423c13"],
+   "saca": "prepagas y tarifas",
+   "notas": ["943ef538ed1f", "9a22e83e91f6"],
+   "ultimo": "7808d68a374e",
+   "por_que": "Bolsillo de casi todo el AMBA, a dos días. El título anterior decía «los colectivos del AMBA», y las líneas nacionales siguen congeladas.",
+   "correcciones": ["orden", "titulo"]
+  },
+  {
+   "id": "milei-trump",
+   "seccion": "politica",
+   "titulo": "Milei se reunió con Marco Rubio en Mar-a-Lago tras respaldar el ataque de EE.UU. a Cuba",
+   "rotulo": "Milei, Rubio, Escudo de las Américas",
+   "incluye": "milei.*(trump|rubio)|escudo de las americas",
+   "excluye": "chupa|musk|vergüenza|verguenza|retenciones|descarga|apendice|mascota|lamelas|que paso en cuba hoy|buenas conversaciones",
+   "horas": 30,
+   "ultimo": "ef29f7e02bfd",
+   "por_que": "La reunión con Rubio es lo que se agregó a la cena de anoche. El código todavía dice que Milei va a viajar, y en otro tema titula con el embajador Lamelas.",
+   "correcciones": ["repetido", "vencido", "titulo"]
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "seccion_nombre": "El país",
+   "titulo": "Más de 20.000 desplazados en el Litoral: el Paraná seguiría subiendo en Corrientes hasta el 5 de enero",
+   "rotulo": "Inundaciones, Corrientes, Paraná",
+   "historias": ["220487b33a"],
+   "incluye": "crecida|inundacion|evacuad|avance del rio parana",
+   "excluye": "chile|ecuador|bolivia|messi|sumergido|mosquito|river|brasil|nino le gano|maiz|cordoba|rio de la plata",
+   "saca": "messi|coimbra|rio de la plata|cordoba",
+   "horas": 30,
+   "ultimo": "1d09ed2bbc90",
+   "por_que": "Emergencia que sigue, con un pronóstico nuevo del Instituto Nacional del Agua. El código titula con la recorrida de Karina Milei del domingo.",
+   "correcciones": ["titulo"]
+  },
+  {
+   "id": "jubilaciones",
+   "seccion": "economia",
+   "titulo": "Oficializaron la suba de 1,52% en jubilaciones y asignaciones de enero; el bono sigue en $70.000",
+   "rotulo": "ANSES, jubilaciones, enero",
+   "notas": ["0cb6e157c6df", "7fd76af7b0c9", "2ee780b14bdc", "8d71aabc4078", "ecd6322d238d", "c2807bc54183", "46535802e694", "61c1de314762", "bcac944a5289"],
+   "ultimo": "7fd76af7b0c9",
+   "hecho_nuevo": "2026-12-30T07:24:00+00:00",
+   "por_que": "Salió hoy en el Boletín Oficial y les toca a millones de personas. En la edición anterior quedó afuera como nota de servicio, y no lo era.",
+   "correcciones": ["faltaba", "titulo"]
+  },
+  {
+   "id": "estatales",
+   "seccion": "sindicales",
+   "titulo": "Gobierno y estatales negocian hoy salarios: ATE pide $500.000 de suma fija y advierte con un paro",
+   "rotulo": "Paritarias, ATE, estatales",
+   "historias": ["9816d63bde"],
+   "ultimo": "8ef2d42a8f0d",
+   "hecho_nuevo": "2026-12-30T11:47:00+00:00",
+   "por_que": "La reunión estaba citada para las 11.30 y de ahí puede salir un paro. El código no le puso título.",
+   "correcciones": ["orden", "titulo"]
+  },
+  {
+   "id": "arquero-santos",
+   "seccion": "futbol",
+   "titulo": "Hallaron muerto a Diógenes Vinícius, arquero del Santos, tras el accidente de lancha en Búzios",
+   "rotulo": "Diógenes Vinícius, Santos, Búzios",
+   "incluye": "diogenes|arquero del? santos",
+   "horas": 20,
+   "ultimo": "306f0bab122a",
+   "hecho_nuevo": "2026-12-30T11:54:00+00:00",
+   "por_que": "Es lo que más notas junta esta mañana, en ocho diarios. Entra porque se confirmó la muerte, pero no primero como en el código: pasó en Brasil y no cambia el día acá.",
+   "correcciones": ["orden"]
+  },
+  {
+   "id": "riesgo-pais",
+   "seccion": "economia",
+   "titulo": "El riesgo país sigue arriba de los 800 puntos en la última rueda del año",
+   "rotulo": "Riesgo país, bonos, BCRA",
+   "historias": ["70d262b0ab"],
+   "notas": ["c5a02292c7dd"],
+   "saca": "cobertura",
+   "ultimo": "e031843f889a",
+   "por_que": "Cruzó los 800 ayer y hoy cierra el año financiero. Baja porque no se movió.",
+   "correcciones": ["titulo"]
+  },
+  {
+   "id": "casanova",
+   "seccion": "otros",
+   "seccion_nombre": "Policiales",
+   "titulo": "Detuvieron a dos menores por el asesinato de un joven que iba a trabajar en Isidro Casanova",
+   "rotulo": "Isidro Casanova, La Matanza",
+   "historias": ["d38c563556"],
+   "saca": "gardelitos",
+   "notas": ["dac331548ab9", "610af3c0a002", "de3cd7766963"],
+   "ultimo": "de3cd7766963",
+   "hecho_nuevo": "2026-12-30T10:50:00+00:00",
+   "por_que": "Era el suplente y hoy se conoció la segunda detención. Las edades no van en el título porque los diarios no coinciden.",
+   "correcciones": []
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Crecida del Río de la Plata, a la noche",
+   "fecha": "2026-12-30",
+   "notas": ["9738af1636c9", "001c52386536"]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Marcha por Cromañón · Plaza de Mayo",
+   "fecha": "2026-12-30",
+   "notas": ["219218e749d8", "3b8d83a37c63", "9d563d72af50", "f57307f79119"]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Cortes en el centro, hasta mañana a las 14",
+   "fecha": "2026-12-30",
+   "notas": ["3b99caf28a71"]
+  },
+  {
+   "estado": "Mañana",
+   "quien": "Transporte y servicios de la Ciudad, con cambios por Año Nuevo",
+   "fecha": "2026-12-31",
+   "notas": ["74150bff6aa2", "64779b0b1cb9", "c54c8aed7698"]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Peajes sin efectivo",
+   "fecha": "2027-01-01",
+   "notas": ["211cddf998d8", "a51809205d17", "41d5bb199dd9", "6941c5230b76"]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre",
+   "fecha": "2027-01-04",
+   "notas": ["8aeb7bccbbe9"]
+  }
+ ],
+ "afuera": [
+  ["Bienes de Adorni", "Fue ayer a la tarde y hoy no hay un hecho nuevo. Vuelve si se mueve la causa."],
+  ["«La Toretto»", "El pedido de los fiscales es de anoche; hoy solo hay declaraciones."],
+  ["ARCA y las billeteras virtuales", "La norma suspendida era sobre información de residentes fiscales en otros países. Le toca a menos gente de lo que decía la edición anterior."],
+  ["Temporal en Córdoba", "Ocho diarios. Primer suplente: fuera del AMBA y ya pasó lo peor."],
+  ["Causa $LIBRA", "Sigue sin una decisión nueva desde ayer."],
+  ["Procesamientos en la AFA", "La decisión de Casación es de ayer."],
+  ["Ciudadanía por inversión", "Le toca a muy poca gente."],
+  ["Industria en noviembre", "El informe de la UIA recién sale en un diario. Mirarlo en la próxima."],
+  ["Aniversario de Cromañón", "Va como aviso por la marcha, no como tema."]
+ ]
+}
