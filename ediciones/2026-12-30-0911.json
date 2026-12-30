@@ -1,0 +1,295 @@
+{
+ "corte": "2026-12-30T12:11:00+00:00",
+ "modo": "correccion",
+ "temas": [
+  {
+   "id": "cuba",
+   "seccion": "internacionales",
+   "titulo": "Trump dice que negocia con Cuba y advierte que su paciencia «no es ilimitada»",
+   "rotulo": "Cuba, Trump, negociación",
+   "historias": [
+    "ece731ca1e",
+    "767141bb3d"
+   ],
+   "saca": "milei|cancilleria|escudo de las|wall street|bolsas|contradiccion permanente|relanzamiento",
+   "notas": [
+    "d116a8d7001e",
+    "501ea023b2fd",
+    "af80c98ac661"
+   ],
+   "ultimo": "af80c98ac661",
+   "por_que": "Lo que cambió desde ayer es que Trump habla de conversaciones. El código sigue titulando con el ataque del lunes, y dos veces.",
+   "correcciones": [
+    "repetido",
+    "titulo"
+   ]
+  },
+  {
+   "id": "rio-lujan",
+   "seccion": "otros",
+   "seccion_nombre": "Policiales",
+   "titulo": "Hallaron el cuerpo de Facundo Herrera, el joven que cayó al río Luján desde un yate",
+   "rotulo": "Río Luján, San Fernando, Prefectura",
+   "incluye": "rio lujan|facundo herrera",
+   "horas": 60,
+   "ultimo": "22d94d18f199",
+   "hecho_nuevo": "2026-12-30T10:22:00+00:00",
+   "por_que": "Lo encontraron esta mañana y lo cuentan siete diarios. El código todavía no tiene un tema.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "tiempo",
+   "seccion": "ciudad",
+   "titulo": "Lluvias y viento hoy en el AMBA, con ráfagas de hasta 90 km/h y menos calor",
+   "rotulo": "Tormentas, viento, AMBA",
+   "incluye": "(torment|diluvio|alerta).*(amba|ciudad de buenos aires|caba)|(amba|caba).*(torment|lluvi|tiempo)",
+   "excluye": "crecida|cordoba|provincias|departamentos|descuento|martes 29|lunes 28",
+   "horas": 20,
+   "ultimo": "73f3f6e30d59",
+   "por_que": "Es lo primero que cambia el día en el AMBA. Hay además una alerta amarilla por viento para la tarde.",
+   "correcciones": [
+    "orden"
+   ]
+  },
+  {
+   "id": "milei-trump",
+   "seccion": "politica",
+   "titulo": "Milei le dio su «total apoyo» a Trump por Cuba en la cena de Palm Beach",
+   "rotulo": "Milei, Trump, Escudo de las Américas",
+   "incluye": "milei.*trump|escudo de las americas",
+   "excluye": "chupa|musk|vergüenza|verguenza|retenciones|descarga|apendice",
+   "horas": 30,
+   "ultimo": "e4e9fe5bd06e",
+   "por_que": "La cena fue anoche y es la comidilla política de hoy. Dos temas del código dicen que Milei todavía va a viajar.",
+   "correcciones": [
+    "repetido",
+    "vencido",
+    "titulo"
+   ]
+  },
+  {
+   "id": "transporte",
+   "seccion": "ciudad",
+   "titulo": "Desde el viernes suben el subte, los colectivos y los peajes en el AMBA",
+   "rotulo": "Subte, colectivos, peajes, enero",
+   "historias": [
+    "bc6b423c13"
+   ],
+   "saca": "prepagas y tarifas",
+   "notas": [
+    "943ef538ed1f"
+   ],
+   "ultimo": "7808d68a374e",
+   "por_que": "Bolsillo de casi todo el AMBA, a dos días.",
+   "correcciones": [
+    "orden"
+   ]
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "seccion_nombre": "El país",
+   "titulo": "El Litoral sigue inundado y el pico del Paraná se espera hacia el 10 de enero",
+   "rotulo": "Inundaciones, Litoral, Paraná",
+   "historias": [
+    "220487b33a"
+   ],
+   "incluye": "crecida|inundacion|evacuad",
+   "excluye": "chile|ecuador|bolivia|messi|sumergido|mosquito|river|brasil|nino le gano|maiz|cordoba|rio de la plata",
+   "saca": "messi|coimbra|rio de la plata|cordoba",
+   "horas": 30,
+   "ultimo": "74cb33417519",
+   "por_que": "Emergencia que sigue, con fecha para el pico. El código lo tiene primero, pero con la recorrida de Karina Milei del lunes.",
+   "correcciones": [
+    "titulo"
+   ]
+  },
+  {
+   "id": "adorni",
+   "seccion": "politica",
+   "titulo": "Adorni, con los bienes inhibidos y sin poder salir del país por una causa de evasión",
+   "rotulo": "Adorni, evasión, López Biscayart",
+   "historias": [
+    "58da7c8469"
+   ],
+   "ultimo": "dfba0a116080",
+   "por_que": "Fue ayer a la tarde y hoy es tapa en papel. Baja del 1 al 7 porque no hay un hecho nuevo.",
+   "correcciones": []
+  },
+  {
+   "id": "bancos",
+   "seccion": "ciudad",
+   "titulo": "Los bancos cierran desde mañana y vuelven a atender el lunes 4",
+   "rotulo": "Bancos, asueto, Año Nuevo",
+   "notas": [
+    "1b5ba2bacaf4",
+    "ad93dd08bb5c",
+    "8c220c337193",
+    "f12540fffef6",
+    "2c0b6b2a8e01",
+    "f0dd1d7325dd",
+    "64779b0b1cb9",
+    "c54c8aed7698"
+   ],
+   "ultimo": "1b5ba2bacaf4",
+   "por_que": "Hoy es el último día para hacer un trámite en ventanilla.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "riesgo-pais",
+   "seccion": "economia",
+   "titulo": "El riesgo país pasó los 800 puntos y hoy es la última rueda del año",
+   "rotulo": "Riesgo país, BCRA, dólar",
+   "historias": [
+    "70d262b0ab"
+   ],
+   "notas": [
+    "c5a02292c7dd"
+   ],
+   "saca": "cobertura",
+   "ultimo": "c5a02292c7dd",
+   "por_que": "Cruzó los 800 ayer y hoy cierra el año financiero.",
+   "correcciones": [
+    "titulo"
+   ]
+  },
+  {
+   "id": "estatales",
+   "seccion": "sindicales",
+   "titulo": "El Gobierno limitó los aumentos a estatales y ATE amenaza con un paro nacional",
+   "rotulo": "Paritarias, ATE, estatales",
+   "notas": [
+    "5c14c38b5903",
+    "904e4fdbd95e",
+    "28162cf99fed"
+   ],
+   "ultimo": "5c14c38b5903",
+   "hecho_nuevo": "2026-12-30T07:35:00+00:00",
+   "por_que": "Regla nueva de hoy y una posible medida de fuerza. En el código está mezclado con la paritaria de la UOM y sin título.",
+   "correcciones": [
+    "orden",
+    "notas_ajenas",
+    "titulo"
+   ]
+  },
+  {
+   "id": "arca",
+   "seccion": "economia",
+   "titulo": "ARCA dio marcha atrás con los nuevos controles a las billeteras virtuales",
+   "rotulo": "ARCA, billeteras virtuales",
+   "incluye": "arca (dio marcha|suspendio)",
+   "horas": 20,
+   "ultimo": "655db0154aed",
+   "hecho_nuevo": "2026-12-30T05:08:00+00:00",
+   "por_que": "Salió hoy en el Boletín Oficial y le toca a cualquiera que use una billetera virtual.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "toretto",
+   "seccion": "otros",
+   "seccion_nombre": "Policiales",
+   "titulo": "Los fiscales pidieron revocar el arresto domiciliario de «La Toretto»",
+   "rotulo": "La Toretto, La Plata, fiscales",
+   "historias": [
+    "1b59ef82de"
+   ],
+   "saca": "insaurralde",
+   "ultimo": "7f3108e45dcc",
+   "por_que": "Vuelve porque ahora hay un pedido de los fiscales. Ayer a la tarde había quedado afuera.",
+   "correcciones": [
+    "titulo",
+    "notas_ajenas"
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Marcha por Cromañón · Plaza de Mayo",
+   "fecha": "2026-12-30",
+   "notas": [
+    "219218e749d8",
+    "f57307f79119"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Cortes en el centro, hasta mañana a las 14",
+   "fecha": "2026-12-30",
+   "notas": [
+    "3b99caf28a71"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Peajes sin efectivo",
+   "fecha": "2027-01-01",
+   "notas": [
+    "211cddf998d8",
+    "a51809205d17",
+    "41d5bb199dd9",
+    "6941c5230b76"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Crecida del Río de la Plata",
+   "fecha": "2027-01-01",
+   "notas": [
+    "001c52386536"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre",
+   "fecha": "2027-01-04",
+   "notas": [
+    "8aeb7bccbbe9"
+   ]
+  }
+ ],
+ "afuera": [
+  [
+   "Temporal en Córdoba",
+   "Seis diarios. Primer suplente: fuera del AMBA y ya pasó lo peor."
+  ],
+  [
+   "Causa $LIBRA",
+   "Siete diarios. Siguen los pedidos entre tribunales, sin una decisión nueva."
+  ],
+  [
+   "Ciudadanía por inversión",
+   "Le toca a muy poca gente."
+  ],
+  [
+   "Villarruel",
+   "La entrevista fue el lunes."
+  ],
+  [
+   "ANSES",
+   "Nota de servicio repetida; el aumento de enero ya se conocía."
+  ],
+  [
+   "UATRE",
+   "La pelea fue ayer y no hay novedades."
+  ],
+  [
+   "El arquero del Santos",
+   "Siete diarios, pero es una historia de Brasil."
+  ],
+  [
+   "Aniversario de Cromañón",
+   "Va como aviso por la marcha, no como tema."
+  ],
+  [
+   "Crimen en La Matanza",
+   "Cinco diarios. Suplente si hay más novedades por los detenidos."
+  ]
+ ]
+}
