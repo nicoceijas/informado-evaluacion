@@ -1,0 +1,415 @@
+{
+ "corte": "2026-12-31T09:31:21+00:00",
+ "modo": "cero",
+ "temas": [
+  {
+   "id": "tiempo",
+   "seccion": "ciudad",
+   "titulo": "La crecida del Río de la Plata superó los tres metros y anegó calles y viviendas en la costa bonaerense",
+   "rotulo": "Río de la Plata, crecida, costa",
+   "notas": [
+    "b0b2c79cd3bd",
+    "a1f7f2f5b1e1",
+    "9f72d8df89ea",
+    "84d8be396882",
+    "9738af1636c9",
+    "001c52386536"
+   ],
+   "hecho_nuevo": "2026-12-31T03:00:41+00:00",
+   "ultimo": "b0b2c79cd3bd",
+   "por_que": "Pasó esta madrugada en el AMBA y condiciona la salida de hoy en la costa. Lo cuentan dos diarios, pero cambia el día de quien vive ahí (regla 4). Infobae dice que superó las previsiones; La Nación nombra a Quilmes y Avellaneda. El título no habla del tiempo de hoy porque los diarios no coinciden: La Nación anuncia tormentas a la mañana, y Perfil e Infobae no esperan lluvias."
+  },
+  {
+   "id": "bancos",
+   "seccion": "ciudad",
+   "titulo": "Hoy no abren los bancos, que vuelven el lunes 4; trenes, subte y otros servicios cambian sus horarios",
+   "rotulo": "Bancos, transporte, Año Nuevo",
+   "notas": [
+    "87c5fc7e0a55",
+    "e8755bcb2b0a",
+    "11d659ec8b50",
+    "2c0b6b2a8e01",
+    "1b5ba2bacaf4",
+    "705a723359f7",
+    "ad93dd08bb5c",
+    "8c220c337193",
+    "40ec9b00e05d",
+    "3fd202ebba02",
+    "737d2742aec8",
+    "74150bff6aa2",
+    "64779b0b1cb9",
+    "ecdf3259928a",
+    "4da932f24d5f"
+   ],
+   "ultimo": "87c5fc7e0a55",
+   "por_que": "Es hoy y le toca a casi todo el AMBA: hay que saberlo antes de salir. Se suman los trenes, que Diario Popular da como restringidos en todas las líneas."
+  },
+  {
+   "id": "cuba",
+   "seccion": "internacionales",
+   "titulo": "Cuba negó que negocie con Estados Unidos; Trump informó al Congreso los ataques y no descartó más acciones",
+   "rotulo": "Cuba, Estados Unidos, Trump",
+   "notas": [
+    "0f4c5f70c572",
+    "b9250e472467",
+    "ab5dca2d556b",
+    "7a4c70ae1d15",
+    "63bc72d1de3d",
+    "54c6c55cd9de",
+    "31855daade39",
+    "0e1abf995687",
+    "cf01d7a1fdcb",
+    "531e082fdc33",
+    "f9167ad8e9fe",
+    "159997ad14f7",
+    "c31e8972d13b",
+    "a563db3e2b03",
+    "345da1856bb5",
+    "be6f4ebcf067",
+    "747a54e43562",
+    "5dc997d0d4c6",
+    "af80c98ac661",
+    "d116a8d7001e"
+   ],
+   "ultimo": "0f4c5f70c572",
+   "por_que": "Es el tema con más espacio en los diarios. Lo último es la negativa de La Habana, de anoche, que contradice lo que venía diciendo Trump, y la carta de la Casa Blanca al Congreso. No lleva «hecho nuevo» porque las dos cosas son de ayer."
+  },
+  {
+   "id": "transporte",
+   "seccion": "ciudad",
+   "titulo": "El viernes suben el subte, los peajes y los colectivos de CABA y Provincia; el 5, el saldo negativo de la SUBE",
+   "rotulo": "Subte, colectivos, peajes, SUBE",
+   "notas": [
+    "58c6b05fbc23",
+    "98cfdb5d7abb",
+    "d73329264cec",
+    "b481807faf63",
+    "5cd3a57fe29a",
+    "6bf4e9ad7142",
+    "943ef538ed1f",
+    "9a22e83e91f6",
+    "1815062751a3",
+    "7808d68a374e"
+   ],
+   "ultimo": "98cfdb5d7abb",
+   "por_que": "Bolsillo de casi todo el AMBA, y es mañana. Las líneas nacionales de colectivos quedan sin cambios. Sin novedades desde anoche: sigue arriba por la fecha."
+  },
+  {
+   "id": "luz-gas",
+   "seccion": "economia",
+   "titulo": "Los hogares sin subsidio pagarán en enero 3,26% menos de luz y 2,13% más de gas; cambia el descuento al resto",
+   "rotulo": "Luz, gas, tarifas de enero",
+   "notas": [
+    "4b3b9778d324",
+    "65522b342860",
+    "d01ea639cc2a",
+    "d1eb94e850db",
+    "d8e1ca0de303",
+    "012a6732cab4",
+    "986450dc4cf9",
+    "584e53f29330",
+    "c24d54a0bb5a"
+   ],
+   "hecho_nuevo": "2026-12-31T05:10:37+00:00",
+   "ultimo": "4b3b9778d324",
+   "por_que": "Las tarifas de enero salieron hoy en el Boletín Oficial y las cuentan tres diarios. Llega a todos los hogares. Los dos porcentajes están solo en Perfil; Infobae confirma que luz y gas van en sentidos opuestos. Ámbito avisó ayer que en la provincia de Buenos Aires la luz sube, sin bajada que lo explique."
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "seccion_nombre": "El país",
+   "titulo": "Más de 1.100 personas dejaron sus casas en Corrientes; el río Gualeguaychú superó el nivel de evacuación",
+   "rotulo": "Inundaciones, Corrientes, Gualeguaychú",
+   "notas": [
+    "ce639fae2aac",
+    "3b7db6042a0f",
+    "48e800a2ca09",
+    "044baa77e5c2",
+    "e8fa48874dc7",
+    "96f6c4fa5291",
+    "016038ee7272",
+    "8311714f038b",
+    "791e24e49ed2",
+    "d5d80a1ff5c2",
+    "3b558f6eda69",
+    "967acce8349c",
+    "bf85c7b22f1f",
+    "eb0a25fbb61f",
+    "6133705dce97",
+    "5233079bfd12",
+    "1d09ed2bbc90",
+    "e816674bcad8",
+    "b69fdac65a73",
+    "5b588972f747",
+    "74cb33417519"
+   ],
+   "hecho_nuevo": "2026-12-31T06:37:59+00:00",
+   "ultimo": "ce639fae2aac",
+   "por_que": "Seis diarios y dos datos de esta madrugada: el Paraná en 8,37 metros en Corrientes y el Gualeguaychú en 4,25. El título dice «dejaron sus casas» y no «evacuados»: según Clarín, solo el 10% fue a centros de evacuados."
+  },
+  {
+   "id": "dolar-bcra",
+   "seccion": "economia",
+   "titulo": "Los argentinos compraron más de US$4.000 millones en noviembre; el Tesoro suma dólares para pagar en enero",
+   "rotulo": "Dólar, compras, Tesoro",
+   "notas": [
+    "114a6a7209d9",
+    "556144d500f8",
+    "9620ddc6db34",
+    "c9dc64566b7f",
+    "afd3a8f1c052",
+    "5b90aef90c6c",
+    "0bde4580f7bc",
+    "2eb24208d33e",
+    "7095fbfa9d59",
+    "753c139965ad",
+    "ebe020333dad",
+    "9930b5bd45cd",
+    "b9838afadea3",
+    "a12800c7da59",
+    "f2db90556f16",
+    "3dcf40728c3d",
+    "3a60a1e71899",
+    "d475999c1341",
+    "2d2bab847809",
+    "bbcdc86692f3",
+    "67d326c2f53e",
+    "71586d93ab4a"
+   ],
+   "ultimo": "556144d500f8",
+   "por_que": "Seis diarios. El dato de noviembre es de ayer a la tarde; se suma la compra del Tesoro al Banco Central, que Infobae publicó esta madrugada. El título dice «más de US$4.000 millones» porque cada diario mide distinto, entre 4.092 y 4.600. Son compras brutas de personas: descontadas las ventas, La Nación e Infobae dan US$3.666 millones."
+  },
+  {
+   "id": "milei-trump",
+   "seccion": "politica",
+   "titulo": "Quirno defendió al funcionario de Trump que dijo «patio trasero»; el acuerdo comercial quedó para febrero",
+   "rotulo": "Milei, Quirno, patio trasero",
+   "notas": [
+    "3ae5dc5deefc",
+    "c4884e407b2e",
+    "c270163610db",
+    "bc48e02d044e",
+    "f8523b0c252d",
+    "0994d754c966",
+    "933b069450cf",
+    "c4eae40c3a9a",
+    "6304af21dc01",
+    "a7069c888238"
+   ],
+   "ultimo": "3ae5dc5deefc",
+   "por_que": "La discusión sigue abierta: anoche respondió el canciller, que dijo que Stephen Miller hablaba de todo el hemisferio, y hoy Página/12 junta el rechazo opositor. El dato con consecuencias es el acuerdo, sin los 37 senadores que necesita."
+  },
+  {
+   "id": "retenciones",
+   "seccion": "economia",
+   "titulo": "El viernes empieza la baja escalonada de las retenciones a la soja, el maíz, el sorgo y el girasol",
+   "rotulo": "Retenciones, campo, exportaciones",
+   "notas": [
+    "eb13d54f354e",
+    "a37ebf38621f",
+    "87b16fd6db6e",
+    "b02eb5300187",
+    "b64ba488f561",
+    "111192d03256",
+    "3f0ed1814fc4",
+    "72bb50fb79d9"
+   ],
+   "ultimo": "eb13d54f354e",
+   "por_que": "Entra en vigencia mañana y lo cuentan siete diarios. El esquema se anunció en mayo y sigue hasta diciembre de 2028; el costo fiscal estimado para 2027 es de US$415 millones."
+  },
+  {
+   "id": "fentanilo",
+   "seccion": "otros",
+   "seccion_nombre": "Salud",
+   "titulo": "La ANMAT tomó medidas contra un laboratorio tras el hallazgo de una bacteria en ampollas de fentanilo",
+   "rotulo": "ANMAT, fentanilo, laboratorio",
+   "notas": [
+    "f629b08359b8",
+    "a48d086ec620"
+   ],
+   "hecho_nuevo": "2026-12-31T05:52:17+00:00",
+   "ultimo": "f629b08359b8",
+   "por_que": "Salió hoy en el Boletín Oficial. Son dos diarios, pero es un medicamento de uso hospitalario y una decisión oficial nueva. Las bajadas no dicen el nombre del laboratorio ni qué medidas son, y el título no lo completa."
+  },
+  {
+   "id": "rio-lujan",
+   "seccion": "otros",
+   "seccion_nombre": "Policiales",
+   "titulo": "Tras la muerte de Facundo Herrera, denuncian que en los yates del Delta no se respeta el límite de pasajeros",
+   "rotulo": "Facundo Herrera, Delta, yates",
+   "notas": [
+    "2e63494d154b"
+   ],
+   "incluye": "rio lujan|facundo herrera",
+   "horas": 74,
+   "ultimo": "2e63494d154b",
+   "por_que": "Lo cuentan siete diarios y pasó en el AMBA. El caso no tiene novedad judicial desde la autopsia de ayer; lo que sigue abierto es el control de las fiestas en el río, que hoy es nota de Clarín."
+  },
+  {
+   "id": "san-vicente",
+   "seccion": "politica",
+   "titulo": "La Libertad Avanza apartó a su coordinador en San Vicente tras la detención de un concejal, que ya renunció",
+   "rotulo": "San Vicente, La Libertad Avanza, concejal",
+   "notas": [
+    "614b83fde2ae",
+    "680728c85dc0",
+    "ddf6b17c0478",
+    "7f3081d30635",
+    "8df8eacda2fd",
+    "1eae0d43566e",
+    "7f498ef28181",
+    "4f08c8380cad"
+   ],
+   "hecho_nuevo": "2026-12-31T03:00:19+00:00",
+   "ultimo": "614b83fde2ae",
+   "por_que": "Cinco diarios y una consecuencia política de esta madrugada, en el Conurbano. El concejal fue detenido en un operativo por autopartes robadas; no hay condena."
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Crecida del Río de la Plata, con calles anegadas en la costa bonaerense",
+   "fecha": "2026-12-31",
+   "notas": [
+    "b0b2c79cd3bd",
+    "9f72d8df89ea",
+    "84d8be396882"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Cortes en el centro por la carrera San Silvestre, hasta las 14",
+   "fecha": "2026-12-31",
+   "notas": [
+    "3b99caf28a71",
+    "6c676b28f602"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Trenes, subte y colectivos, con horarios de fin de año",
+   "fecha": "2026-12-31",
+   "notas": [
+    "e8755bcb2b0a",
+    "87c5fc7e0a55",
+    "11d659ec8b50",
+    "737d2742aec8",
+    "4da932f24d5f",
+    "3fd202ebba02"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Suben el subte, los colectivos de CABA y Provincia y los peajes porteños",
+   "fecha": "2027-01-01",
+   "notas": [
+    "7808d68a374e",
+    "1815062751a3",
+    "943ef538ed1f",
+    "6bf4e9ad7142"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Peajes sin efectivo",
+   "fecha": "2027-01-01",
+   "notas": [
+    "89e0daef79aa",
+    "0c345a0737e0",
+    "211cddf998d8",
+    "41d5bb199dd9",
+    "6941c5230b76"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Nuevas tarifas de luz y gas",
+   "fecha": "2027-01-01",
+   "notas": [
+    "4b3b9778d324",
+    "65522b342860",
+    "d01ea639cc2a"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre, suspendido hasta el 9/2",
+   "fecha": "2027-01-04",
+   "notas": [
+    "8aeb7bccbbe9",
+    "83bede353714"
+   ]
+  },
+  {
+   "estado": "Mar 5/1",
+   "quien": "Más saldo negativo en la SUBE",
+   "fecha": "2027-01-05",
+   "notas": [
+    "98cfdb5d7abb",
+    "5cd3a57fe29a"
+   ]
+  }
+ ],
+ "afuera": [
+  [
+   "Arquero del Santos",
+   "Primer suplente. Es de lo que más espacio tiene, pero pasó en Brasil el martes y la nota de esta madrugada repite el testimonio de anoche."
+  ],
+  [
+   "Empleo público y paritaria estatal",
+   "Segundo suplente. El dato de los 20.170 puestos es de anoche, sin novedad hoy ni fecha de otra reunión."
+  ],
+  [
+   "UATRE",
+   "Las dos decisiones judiciales son de ayer a la tarde y ya estuvieron en la edición anterior."
+  ],
+  [
+   "Registro de cupones de tarjetas",
+   "Se anunció ayer a la tarde; hoy no hay nada nuevo."
+  ],
+  [
+   "Jubilaciones y asignaciones",
+   "Se repite la suba de 1,52% y el bono. Se empieza a pagar el 11 de enero: conviene volver cuando se acerque."
+  ],
+  [
+   "Farmacias sin troquel desde el viernes",
+   "Cuatro diarios, pero PAMI aclaró que se puede seguir retirando con DNI y credencial: cambia poco para el afiliado."
+  ],
+  [
+   "Demoras de Buquebus",
+   "Anoche había salidas demoradas por el vuelco del remolcador en Colonia. Ninguna nota de hoy dice si siguen."
+  ],
+  [
+   "Gabinete de Lula",
+   "Tres diarios. Asume el 5 de enero: mirarlo ese día."
+  ],
+  [
+   "Ataques informáticos a Google y Anthropic",
+   "Varios diarios, sin efecto informado para los usuarios. Aclaración: Claude, que edita esto, es de Anthropic."
+  ],
+  [
+   "Denuncia contra Insfrán",
+   "Cuatro diarios. Es la presentación de un senador opositor, sin decisión de la Justicia."
+  ],
+  [
+   "Posible ataque de Estados Unidos a Irán",
+   "Un solo diario y en potencial."
+  ],
+  [
+   "Multas por fuego en parques nacionales",
+   "Dos diarios, de hoy. No toca al AMBA."
+  ],
+  [
+   "Venta de autos en 2026",
+   "Cayó 10,2%. Es un balance anual."
+  ],
+  [
+   "Crimen del empleado municipal en Mar del Plata",
+   "Los dos adolescentes se entregaron ayer. Fuera del AMBA y sin novedad."
+  ],
+  [
+   "El tiempo para la noche de Año Nuevo",
+   "Los pronósticos de los diarios se contradicen: La Nación habla de tormentas y sudestada; Infobae y Perfil, de una noche sin lluvias."
+  ]
+ ]
+}
