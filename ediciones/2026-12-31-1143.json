@@ -1,0 +1,521 @@
+{
+ "corte": "2026-12-31T14:43:43+00:00",
+ "modo": "correccion",
+ "temas": [
+  {
+   "id": "bancos",
+   "seccion": "ciudad",
+   "titulo": "Sin bancos hasta el lunes 4; hoy hay trenes restringidos y en la Ciudad piden no sacar la basura",
+   "rotulo": "Año Nuevo, bancos, transporte",
+   "notas": [
+    "4aa9d51c8095",
+    "78d68faa8913",
+    "490f48848823",
+    "062d451f19b8",
+    "87c5fc7e0a55",
+    "e8755bcb2b0a",
+    "11d659ec8b50",
+    "2c0b6b2a8e01",
+    "1b5ba2bacaf4",
+    "705a723359f7",
+    "ad93dd08bb5c",
+    "8c220c337193",
+    "40ec9b00e05d",
+    "3fd202ebba02",
+    "737d2742aec8",
+    "74150bff6aa2",
+    "64779b0b1cb9",
+    "ecdf3259928a",
+    "4da932f24d5f"
+   ],
+   "ultimo": "4aa9d51c8095",
+   "por_que": "Es de hoy y le toca a casi todo el AMBA; al mediodía, lo que falta es volver a casa y la noche. Se suma la basura: Diario Popular dice que no hay que sacarla el jueves y Página/12, que tampoco el viernes, porque la recolección vuelve el sábado. El código lo tenía séptimo, mezclado con los aumentos de enero, y con el título de los aumentos.",
+   "correcciones": [
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "tiempo",
+   "seccion": "ciudad",
+   "titulo": "El Río de la Plata inundó zonas de Quilmes, Avellaneda, Tigre y Ensenada; se esperaba que hoy empezara a bajar",
+   "rotulo": "Río de la Plata, crecida, costa",
+   "notas": [
+    "e32c7ffbbab7",
+    "b0b2c79cd3bd",
+    "a1f7f2f5b1e1",
+    "9f72d8df89ea",
+    "84d8be396882",
+    "9738af1636c9",
+    "001c52386536"
+   ],
+   "hecho_nuevo": "2026-12-31T03:00:41+00:00",
+   "ultimo": "e32c7ffbbab7",
+   "por_que": "Pasó de madrugada y sigue condicionando a la costa. Baja un puesto porque lo que viene es la bajante: Diario Popular, a las 8:10, dice que se esperaba para hoy. Ninguna nota posterior confirma si ya bajó, y el título no lo afirma. Se saca la nota del Paraná que el código había juntado acá.",
+   "correcciones": [
+    "orden",
+    "titulo",
+    "notas_ajenas"
+   ]
+  },
+  {
+   "id": "transporte",
+   "seccion": "ciudad",
+   "titulo": "Mañana suben subte, peajes y colectivos de CABA y Provincia; los peajes nacionales dejan de aceptar efectivo",
+   "rotulo": "Subte, colectivos, peajes, SUBE",
+   "notas": [
+    "ee81cb2eeb14",
+    "a8592a568d85",
+    "c07ffeaf2288",
+    "4f933e0e18a3",
+    "0c345a0737e0",
+    "89e0daef79aa",
+    "41d5bb199dd9",
+    "6941c5230b76",
+    "211cddf998d8",
+    "a51809205d17",
+    "32529df49dde",
+    "58c6b05fbc23",
+    "98cfdb5d7abb",
+    "d73329264cec",
+    "b481807faf63",
+    "5cd3a57fe29a",
+    "6bf4e9ad7142",
+    "943ef538ed1f",
+    "9a22e83e91f6",
+    "1815062751a3",
+    "7808d68a374e"
+   ],
+   "ultimo": "ee81cb2eeb14",
+   "por_que": "Bolsillo de casi todo el AMBA, y es mañana. Se suma al tema el fin del efectivo en los peajes, que cuentan siete diarios y estaba solo en los avisos: quien sale a la ruta mañana lo necesita. Las líneas nacionales de colectivos no suben. El saldo negativo de la SUBE, que cambia el 5, queda en los avisos.",
+   "correcciones": [
+    "faltaba",
+    "titulo"
+   ]
+  },
+  {
+   "id": "cuba",
+   "seccion": "internacionales",
+   "titulo": "Estados Unidos pidió a sus ciudadanos que evalúen dejar Cuba; La Habana excarceló a un líder opositor",
+   "rotulo": "Cuba, Estados Unidos, alerta",
+   "notas": [
+    "31ba86d5263f",
+    "d959eda8bc1d",
+    "6a71556038be",
+    "149339326bde",
+    "d7c12c976cdb",
+    "0f4c5f70c572",
+    "b9250e472467",
+    "ab5dca2d556b",
+    "7a4c70ae1d15",
+    "63bc72d1de3d",
+    "54c6c55cd9de",
+    "31855daade39",
+    "0e1abf995687",
+    "cf01d7a1fdcb",
+    "531e082fdc33",
+    "f9167ad8e9fe",
+    "159997ad14f7",
+    "c31e8972d13b",
+    "a563db3e2b03",
+    "345da1856bb5",
+    "be6f4ebcf067",
+    "747a54e43562",
+    "5dc997d0d4c6",
+    "af80c98ac661",
+    "d116a8d7001e"
+   ],
+   "hecho_nuevo": "2026-12-31T11:54:08+00:00",
+   "ultimo": "31ba86d5263f",
+   "por_que": "Es el tema con más espacio en los diarios y tiene dos hechos de hoy: la nueva alerta de la embajada, en tres diarios, y la salida de Manuel Cuesta Morúa, que sigue con arresto domiciliario (solo Perfil). El código lo tenía repetido en tres temas y titulaba con la ruptura de relaciones, que ya no es lo último.",
+   "correcciones": [
+    "repetido",
+    "vencido",
+    "titulo"
+   ]
+  },
+  {
+   "id": "luz-gas",
+   "seccion": "economia",
+   "titulo": "Sin subsidio, la luz baja 3,26% y el gas sube 2,13% en enero; con subsidio, hay descuentos de hasta 73% y 75%",
+   "rotulo": "Luz, gas, tarifas de enero",
+   "notas": [
+    "76f6b79252a6",
+    "c20c4923eba8",
+    "93440c3fe47d",
+    "4b3b9778d324",
+    "65522b342860",
+    "d01ea639cc2a",
+    "d1eb94e850db",
+    "d8e1ca0de303",
+    "012a6732cab4",
+    "986450dc4cf9",
+    "584e53f29330",
+    "c24d54a0bb5a"
+   ],
+   "hecho_nuevo": "2026-12-31T05:10:37+00:00",
+   "ultimo": "76f6b79252a6",
+   "por_que": "Llega a todos los hogares y rige desde mañana. Ya son seis diarios de hoy, y los dos porcentajes, que a la mañana estaban solo en Perfil, los repite Diario Popular, que agrega los topes de descuento: 73% en luz y 75% en gas. Ámbito habla de «aumentos» porque mira otra cosa: la parte de la distribución, que sube 0,91% en Edenor y 0,84% en Edesur.",
+   "correcciones": [
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "edenor-metrogas",
+   "seccion": "economia",
+   "titulo": "El Gobierno autorizó a Edenor a comprar el 70% de Metrogas y le prohibió pasar ese costo a las tarifas",
+   "rotulo": "Edenor, Metrogas, tarifas",
+   "notas": [
+    "899cc0f19a19",
+    "a0a014d65da7",
+    "2739c6198907",
+    "3e2a4f0c250d"
+   ],
+   "hecho_nuevo": "2026-12-31T11:33:00+00:00",
+   "ultimo": "899cc0f19a19",
+   "por_que": "Es de hoy, lo cuentan cuatro diarios y toca a dos empresas que dan luz y gas en el AMBA. El código no lo tenía entre sus temas. La operación es de unos US$780 millones y la vendedora es YPF.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "seccion_nombre": "El país",
+   "titulo": "Las inundaciones afectan a más de 23.000 personas en cinco provincias; vecinos de Gualeguaychú dejan sus casas",
+   "rotulo": "Inundaciones, Litoral, Gualeguaychú",
+   "notas": [
+    "f2a65cbf07ce",
+    "3dff8d8e8c63",
+    "ce639fae2aac",
+    "3b7db6042a0f",
+    "48e800a2ca09",
+    "044baa77e5c2",
+    "e8fa48874dc7",
+    "96f6c4fa5291",
+    "016038ee7272",
+    "8311714f038b",
+    "791e24e49ed2",
+    "d5d80a1ff5c2",
+    "3b558f6eda69",
+    "967acce8349c",
+    "bf85c7b22f1f",
+    "eb0a25fbb61f",
+    "6133705dce97",
+    "5233079bfd12",
+    "1d09ed2bbc90",
+    "e816674bcad8",
+    "b69fdac65a73",
+    "5b588972f747",
+    "74cb33417519"
+   ],
+   "hecho_nuevo": "2026-12-31T13:09:57+00:00",
+   "ultimo": "3dff8d8e8c63",
+   "por_que": "Sigue creciendo: hoy se sumaron vecinos de Gualeguaychú que dejaron sus casas. El dato de 23.000 es de la Agencia Federal de Emergencias y mide personas afectadas, no evacuadas, aunque una nota de Infobae de ayer use esa palabra. El pico de 6,70 metros del Paraná queda afuera del título porque la bajada no dice en qué ciudad. El código titulaba con la recorrida de Karina Milei, ya vencida.",
+   "correcciones": [
+    "vencido",
+    "titulo"
+   ]
+  },
+  {
+   "id": "obras-transporte",
+   "seccion": "ciudad",
+   "titulo": "El lunes cierran la estación Ángel Gallardo (subte B), por tres meses, y el ramal Tigre del Mitre, por 37 días",
+   "rotulo": "Subte B, Mitre, obras",
+   "notas": [
+    "6cc3dc5fea09",
+    "8aeb7bccbbe9",
+    "83bede353714"
+   ],
+   "hecho_nuevo": "2026-12-31T14:33:00+00:00",
+   "ultimo": "6cc3dc5fea09",
+   "por_que": "Son solo dos diarios, pero cambia el viaje de mucha gente desde el lunes (regla 4): el ramal a Tigre lleva 39.000 pasajeros por día, según La Nación. Lo nuevo es la estación del subte, que publicó Ámbito a las 11:33; con esa ya son cinco cerradas.",
+   "correcciones": [
+    "faltaba"
+   ]
+  },
+  {
+   "id": "ciudadania",
+   "seccion": "politica",
+   "titulo": "La Unión Europea revisa la ciudadanía argentina por inversión; Caputo negó que peligre el viaje sin visa",
+   "rotulo": "Ciudadanía por inversión, Europa, visas",
+   "notas": [
+    "dfe7231c6748",
+    "c62536114056",
+    "ac8a607e31f8",
+    "11d6c789e2d8",
+    "2c6df1d073b3",
+    "c1f814d41dcc"
+   ],
+   "ultimo": "dfe7231c6748",
+   "por_que": "Cinco diarios entre ayer y hoy. Puede tocar a cualquiera que viaje a Europa, y la discusión está abierta: hoy se sumó el proyecto de La Cámpora para derogar el programa. No lleva «hecho nuevo» porque las advertencias europeas y la respuesta de Caputo son de ayer. El código titulaba con los requisitos, que son del martes.",
+   "correcciones": [
+    "vencido",
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "adorni",
+   "seccion": "politica",
+   "titulo": "Adorni, con los bienes inhibidos por presunta evasión, pidió a la Justicia que lo deje vender un departamento",
+   "rotulo": "Manuel Adorni, bienes, Justicia",
+   "notas": [
+    "48596e9b06e2",
+    "bb40652fd5c3",
+    "b1a0ec1567ff",
+    "dfba0a116080",
+    "b8a867b73d32",
+    "7b8777c53444",
+    "0fe1974e8f18",
+    "a95c276cdded",
+    "fc21ea8afda6",
+    "0f8d03007fa5",
+    "590cda9cdf2e"
+   ],
+   "hecho_nuevo": "2026-12-31T13:23:10+00:00",
+   "ultimo": "48596e9b06e2",
+   "por_que": "Vuelve porque hay un hecho de hoy: el pedido, que por ahora cuenta solo Clarín. La inhibición, del martes, la contaron siete diarios y la causa sigue en enero. No hay condena, y el título dice «presunta».",
+   "correcciones": [
+    "vencido",
+    "titulo"
+   ]
+  },
+  {
+   "id": "retenciones",
+   "seccion": "economia",
+   "titulo": "Mañana empieza la baja de retenciones; el agro ingresó US$30.011 millones en 2026, 4% menos que en 2025",
+   "rotulo": "Retenciones, campo, exportaciones",
+   "notas": [
+    "db43dd938c30",
+    "ddd503c1089d",
+    "3df27817b19c",
+    "450e2cd84940",
+    "1b8cc26f1101",
+    "eb13d54f354e",
+    "a37ebf38621f",
+    "87b16fd6db6e",
+    "b02eb5300187",
+    "b64ba488f561",
+    "111192d03256",
+    "3f0ed1814fc4",
+    "72bb50fb79d9"
+   ],
+   "hecho_nuevo": "2026-12-31T10:48:33+00:00",
+   "ultimo": "db43dd938c30",
+   "por_que": "La baja rige desde mañana y hoy cinco diarios dan el balance del año. Diciembre fue muy bueno, 183% más que un año antes, pero el año cerró 4% abajo: el título lleva el dato del año, que es el que resume. El código lo tenía en dos temas.",
+   "correcciones": [
+    "repetido",
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "milei-trump",
+   "seccion": "politica",
+   "titulo": "El PRO respaldó el ataque de Estados Unidos a Cuba, igual que Milei; la UCR tomó distancia",
+   "rotulo": "PRO, UCR, Milei, Cuba",
+   "notas": [
+    "6cd3d88c221e",
+    "4736e3f3a56a",
+    "17dee6f396b8",
+    "31d59eea8fe7",
+    "c4884e407b2e",
+    "3ae5dc5deefc"
+   ],
+   "ultimo": "6cd3d88c221e",
+   "por_que": "La discusión argentina por Cuba sigue en la portada de Perfil y de Página/12. El comunicado del PRO es de ayer, por eso no lleva «hecho nuevo»; lo de la UCR está solo en Perfil. Reemplaza a la polémica por «patio trasero», que hoy no tiene novedad.",
+   "correcciones": [
+    "repetido",
+    "titulo"
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Trenes, subte y colectivos, con horarios de fin de año",
+   "fecha": "2026-12-31",
+   "notas": [
+    "4aa9d51c8095",
+    "e8755bcb2b0a",
+    "87c5fc7e0a55",
+    "78d68faa8913",
+    "490f48848823",
+    "737d2742aec8"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Últimos cortes en el centro por la San Silvestre, hasta las 14",
+   "fecha": "2026-12-31",
+   "notas": [
+    "3b99caf28a71",
+    "6c676b28f602"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Costa del Río de la Plata, con zonas anegadas por la crecida",
+   "fecha": "2026-12-31",
+   "notas": [
+    "e32c7ffbbab7",
+    "b0b2c79cd3bd",
+    "9f72d8df89ea"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Buquebus, con demoras; paro marítimo en Uruguay hasta las 13",
+   "fecha": "2026-12-31",
+   "notas": [
+    "6a094b33cdae",
+    "e9a11a8a613d"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Ciudad: no sacar la basura; la recolección vuelve el sábado",
+   "fecha": "2026-12-31",
+   "notas": [
+    "4aa9d51c8095",
+    "062d451f19b8"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Suben el subte, los colectivos de CABA y Provincia y los peajes porteños",
+   "fecha": "2027-01-01",
+   "notas": [
+    "7808d68a374e",
+    "1815062751a3",
+    "ee81cb2eeb14",
+    "6bf4e9ad7142"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Peajes sin efectivo en rutas y autopistas nacionales",
+   "fecha": "2027-01-01",
+   "notas": [
+    "89e0daef79aa",
+    "0c345a0737e0",
+    "211cddf998d8",
+    "41d5bb199dd9",
+    "6941c5230b76"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Nuevas tarifas de luz y gas",
+   "fecha": "2027-01-01",
+   "notas": [
+    "76f6b79252a6",
+    "93440c3fe47d",
+    "4b3b9778d324",
+    "65522b342860"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Subte B, estación Ángel Gallardo cerrada por tres meses",
+   "fecha": "2027-01-04",
+   "notas": [
+    "6cc3dc5fea09"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre, suspendido hasta el 9/2",
+   "fecha": "2027-01-04",
+   "notas": [
+    "8aeb7bccbbe9",
+    "83bede353714"
+   ]
+  },
+  {
+   "estado": "Mar 5/1",
+   "quien": "Más saldo negativo en la SUBE",
+   "fecha": "2027-01-05",
+   "notas": [
+    "98cfdb5d7abb",
+    "5cd3a57fe29a"
+   ]
+  }
+ ],
+ "afuera": [
+  [
+   "Dólar y Banco Central",
+   "Primer suplente. Siete diarios, pero los dos datos (US$17.148 millones comprados en el año y más de US$4.000 millones de los argentinos en noviembre) son de ayer; hoy se repiten como balance."
+  ],
+  [
+   "Fentanilo y ANMAT",
+   "Segundo suplente. Entró a la mañana. Ámbito agrega que se ratificó la inhibición de un laboratorio, pero las bajadas no dicen cuál ni si hay lotes en uso."
+  ],
+  [
+   "Arancel de Estados Unidos al cobre",
+   "Tres diarios, rige mañana. Todavía es incierto cuánto le toca a la Argentina, según La Nación."
+  ],
+  [
+   "Facundo Herrera y el río Luján",
+   "Sin novedad desde la autopsia de ayer: la nota de Clarín sobre los yates ya estuvo a la mañana."
+  ],
+  [
+   "San Vicente",
+   "El desplazamiento del coordinador de La Libertad Avanza ya estuvo a la mañana y no hay nada nuevo."
+  ],
+  [
+   "«Patio trasero» y acuerdo comercial",
+   "Hoy solo hay columnas de opinión. El acuerdo quedó para febrero."
+  ],
+  [
+   "Arquero del Santos",
+   "El código lo tenía en dos temas. Pasó en Brasil el martes y hoy se repite el testimonio de la esposa."
+  ],
+  [
+   "Villarruel y 2027",
+   "Sigue la repercusión de su entrevista. No anunció una candidatura."
+  ],
+  [
+   "Milei y Zamora por el video",
+   "Cruce en redes, de ayer."
+  ],
+  [
+   "Milei y el nuevo primer ministro de Israel",
+   "Cuatro diarios, de hoy. Fue una llamada, sin anuncios."
+  ],
+  [
+   "Jubilaciones y asignaciones",
+   "Se repiten la suba y el bono. Se empieza a pagar el 11 de enero: conviene volver cuando se acerque."
+  ],
+  [
+   "Prórroga para acreditar la AUH",
+   "Un solo diario, sin fecha en la bajada. Mirarlo si lo toman otros."
+  ],
+  [
+   "Industria, autos y rendimiento de inversiones",
+   "Balances del año."
+  ],
+  [
+   "La Toretto, Piccirillo, UATRE y paritaria estatal",
+   "Sin hechos de hoy."
+  ],
+  [
+   "Tregua entre Rusia y Ucrania",
+   "Son 48 horas por Año Nuevo y se anunció ayer."
+  ],
+  [
+   "Posible ataque de Estados Unidos a Irán",
+   "Un solo diario, en potencial."
+  ],
+  [
+   "Ataques informáticos a Google y Anthropic",
+   "Sin efecto informado para los usuarios. Aclaración: Claude, que edita esto, es de Anthropic."
+  ],
+  [
+   "Pronóstico para esta noche",
+   "Perfil, Infobae y Diario Popular no esperan lluvia en el AMBA; La Nación había anunciado tormentas a la mañana. No hay alerta que avisar."
+  ]
+ ]
+}
