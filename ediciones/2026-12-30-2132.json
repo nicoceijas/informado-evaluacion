@@ -1,0 +1,440 @@
+{
+ "corte": "2026-12-31T00:32:09+00:00",
+ "modo": "correccion",
+ "temas": [
+  {
+   "id": "tiempo",
+   "seccion": "ciudad",
+   "titulo": "El Río de la Plata puede subir 1,40 metros sobre el promedio en la madrugada del jueves; aviso en San Fernando",
+   "rotulo": "Río de la Plata, crecida, AMBA",
+   "notas": [
+    "84d8be396882",
+    "9738af1636c9",
+    "001c52386536"
+   ],
+   "ultimo": "84d8be396882",
+   "por_que": "Es lo primero que va a pasar: el Instituto Nacional del Agua concentra el riesgo en las primeras horas del jueves. Sube al primer puesto y salen las notas de tormentas, porque el alerta para el AMBA era para la madrugada y la mañana de hoy. El código no tiene el tema entre los principales.",
+   "correcciones": [
+    "faltaba",
+    "orden",
+    "titulo",
+    "notas_ajenas"
+   ],
+   "hecho_nuevo": "2026-12-30T20:47:00+00:00"
+  },
+  {
+   "id": "cuba",
+   "seccion": "internacionales",
+   "titulo": "Trump notificó al Congreso los ataques a Cuba y no descartó más acciones; Díaz-Canel dijo que no se rendirá",
+   "rotulo": "Cuba, Díaz-Canel, Trump",
+   "historias": [
+    "ece731ca1e",
+    "767141bb3d",
+    "185efee5ac"
+   ],
+   "saca": "milei|cancilleria|escudo de las|wall street|bolsas|contradiccion permanente|relanzamiento|gobierno evita",
+   "notas": [
+    "0e1abf995687",
+    "b9250e472467",
+    "ab5dca2d556b",
+    "31855daade39",
+    "531e082fdc33",
+    "cf01d7a1fdcb",
+    "345da1856bb5",
+    "a563db3e2b03",
+    "be6f4ebcf067",
+    "5ca6a8518cf5",
+    "c31e8972d13b",
+    "747a54e43562",
+    "d116a8d7001e",
+    "af80c98ac661"
+   ],
+   "ultimo": "0e1abf995687",
+   "por_que": "La carta al Congreso es lo último, de las 21, y por ahora la cuenta un solo diario; la respuesta de Díaz-Canel sigue vigente y está en cinco. El código titula con el ataque del lunes y tiene el asunto en tres temas.",
+   "correcciones": [
+    "repetido",
+    "vencido",
+    "titulo"
+   ],
+   "hecho_nuevo": "2026-12-30T23:59:00+00:00"
+  },
+  {
+   "id": "bancos",
+   "seccion": "ciudad",
+   "titulo": "El jueves no abren los bancos y cambian los horarios del subte y otros servicios de la Ciudad por Año Nuevo",
+   "rotulo": "Bancos, transporte, Año Nuevo",
+   "notas": [
+    "11d659ec8b50",
+    "2c0b6b2a8e01",
+    "1b5ba2bacaf4",
+    "705a723359f7",
+    "ad93dd08bb5c",
+    "8c220c337193",
+    "40ec9b00e05d",
+    "3fd202ebba02",
+    "737d2742aec8",
+    "74150bff6aa2",
+    "64779b0b1cb9",
+    "c54c8aed7698",
+    "062d451f19b8",
+    "ecdf3259928a"
+   ],
+   "ultimo": "11d659ec8b50",
+   "por_que": "Cambia el día de casi todos en el AMBA. El título dice «el jueves» y no «mañana» porque la edición se va a leer también a la mañana. Se suma el cronograma de la Ciudad publicado a la noche. El código tiene los horarios mezclados con las tarifas.",
+   "correcciones": [
+    "faltaba",
+    "titulo"
+   ]
+  },
+  {
+   "id": "transporte",
+   "seccion": "ciudad",
+   "titulo": "El viernes suben el subte, los peajes y los colectivos de CABA y Provincia; el 5, el saldo negativo de la SUBE",
+   "rotulo": "Subte, colectivos, peajes, SUBE",
+   "notas": [
+    "98cfdb5d7abb",
+    "d73329264cec",
+    "b481807faf63",
+    "5cd3a57fe29a",
+    "6bf4e9ad7142",
+    "943ef538ed1f",
+    "9a22e83e91f6",
+    "1815062751a3",
+    "7808d68a374e"
+   ],
+   "ultimo": "98cfdb5d7abb",
+   "por_que": "Bolsillo de casi todo el AMBA, a dos días. Se precisa la fecha de la SUBE: el saldo negativo no cambia el viernes, sino el 5 de enero.",
+   "correcciones": [
+    "orden",
+    "titulo",
+    "notas_ajenas"
+   ]
+  },
+  {
+   "id": "dolar-bcra",
+   "seccion": "economia",
+   "titulo": "Los argentinos compraron más de US$4.000 millones en noviembre; el Banco Central sigue con las bandas en 2027",
+   "rotulo": "Dólar, compras, Banco Central",
+   "notas": [
+    "5b90aef90c6c",
+    "afd3a8f1c052",
+    "0bde4580f7bc",
+    "2eb24208d33e",
+    "753c139965ad",
+    "7095fbfa9d59",
+    "f9281d01e060",
+    "ebe020333dad",
+    "9930b5bd45cd",
+    "a12800c7da59",
+    "b9838afadea3",
+    "71586d93ab4a",
+    "f2db90556f16",
+    "3dcf40728c3d",
+    "3a60a1e71899",
+    "d475999c1341",
+    "2d2bab847809",
+    "bbcdc86692f3",
+    "67d326c2f53e",
+    "c5a02292c7dd",
+    "d43d717cfff5",
+    "f3cfec0b67b0"
+   ],
+   "ultimo": "5b90aef90c6c",
+   "por_que": "El dato de compras de noviembre salió después de la edición anterior y lo cuentan seis diarios; es el más alto desde octubre de 2025. El plan 2027 pasa a segundo lugar. El código todavía titula con la cobertura cambiaria.",
+   "correcciones": [
+    "vencido",
+    "titulo"
+   ],
+   "hecho_nuevo": "2026-12-30T20:41:00+00:00"
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "seccion_nombre": "El país",
+   "titulo": "El Litoral suma 23 mil afectados por las inundaciones y Misiones pide ayuda por su frontera colapsada",
+   "rotulo": "Inundaciones, Litoral, Misiones",
+   "historias": [
+    "220487b33a"
+   ],
+   "incluye": "crecida|inundacion|evacuad|avance del rio parana",
+   "excluye": "chile|ecuador|bolivia|messi|sumergido|mosquito|river|brasil|nino le gano|maiz|cordoba|rio de la plata",
+   "saca": "messi|coimbra|rio de la plata|cordoba|zamora",
+   "horas": 36,
+   "ultimo": "044baa77e5c2",
+   "por_que": "Lo nuevo es el pedido de Misiones, que cuentan cinco diarios: el cierre del paso de Clorinda por la crecida dejó más de 300 camiones varados en Posadas. En el código es un tema aparte y sin título, y las inundaciones siguen con la recorrida de Karina Milei del domingo.",
+   "correcciones": [
+    "repetido",
+    "vencido",
+    "orden",
+    "titulo"
+   ],
+   "hecho_nuevo": "2026-12-30T18:37:00+00:00",
+   "notas": [
+    "e8fa48874dc7",
+    "96f6c4fa5291",
+    "044baa77e5c2",
+    "016038ee7272",
+    "d5d80a1ff5c2",
+    "967acce8349c"
+   ]
+  },
+  {
+   "id": "milei-trump",
+   "seccion": "politica",
+   "titulo": "Un funcionario de Trump llamó «patio trasero» a la región ante Milei; el acuerdo comercial quedó para febrero",
+   "rotulo": "Milei, Trump, patio trasero",
+   "incluye": "milei.*(trump|rubio|sobrevolar)|escudo de las americas|patio trasero|acuerdo con estados unidos|se alineo con el gobierno",
+   "excluye": "chupa|musk|vergüenza|verguenza|retenciones|descarga|apendice|mascota|lamelas|que paso en cuba hoy|buenas conversaciones|ultima reforma|desmesura|bombardeo contra|diaz-canel|encuesta|fortalecido|adorni|villarruel|kim jong|malvinas",
+   "horas": 30,
+   "ultimo": "bc48e02d044e",
+   "por_que": "La frase de Stephen Miller y la explicación del canciller Quirno son lo que se discute a la noche. El acuerdo sigue sin los 37 senadores. Baja un lugar porque la cumbre ya terminó. El código todavía dice que Milei va a viajar.",
+   "correcciones": [
+    "repetido",
+    "vencido",
+    "orden",
+    "titulo"
+   ],
+   "notas": [
+    "bc48e02d044e",
+    "f8523b0c252d",
+    "a7069c888238",
+    "c4eae40c3a9a",
+    "0994d754c966"
+   ]
+  },
+  {
+   "id": "estatales",
+   "seccion": "sindicales",
+   "titulo": "El Estado nacional perdió 20.170 puestos en un año; la paritaria sigue sin oferta y ATE anticipa medidas",
+   "rotulo": "Empleo público, paritarias, ATE",
+   "historias": [
+    "9816d63bde"
+   ],
+   "ultimo": "155463083313",
+   "por_que": "El dato oficial de empleo público es de esta noche y le da contexto a la paritaria, que al mediodía terminó sin propuesta. En el código son dos temas.",
+   "correcciones": [
+    "repetido",
+    "titulo"
+   ],
+   "hecho_nuevo": "2026-12-30T23:48:00+00:00",
+   "notas": [
+    "155463083313",
+    "4de9eb13867b"
+   ]
+  },
+  {
+   "id": "tarjetas",
+   "titulo": "El Banco Central creó un registro de cupones de tarjetas para que los comercios se financien más barato",
+   "por_que": "Lo anunciaron esta tarde y lo cuentan seis diarios. Les cambia las reglas a todos los comercios que cobran con tarjeta. El código no le puso título.",
+   "correcciones": [
+    "faltaba",
+    "titulo"
+   ],
+   "seccion": "economia",
+   "rotulo": "Tarjetas, comercios, Banco Central",
+   "notas": [
+    "3a54377ac8b3",
+    "8feddae071dc",
+    "32088249ff31",
+    "253c6373383e",
+    "fec45c8839c3",
+    "0d7c9be906b2"
+   ],
+   "ultimo": "8feddae071dc",
+   "hecho_nuevo": "2026-12-30T19:22:00+00:00"
+  },
+  {
+   "id": "uatre",
+   "titulo": "UATRE: la Cámara laboral limitó la intervención y un juez federal le bloqueó las cuentas a la conducción",
+   "por_que": "Entra porque hoy hubo dos decisiones judiciales que se cruzan, un día después de los tiros en el centro porteño. El código titula con la pelea de ayer.",
+   "correcciones": [
+    "vencido",
+    "titulo"
+   ],
+   "seccion": "sindicales",
+   "rotulo": "UATRE, Voytenco, intervención",
+   "historias": [
+    "66ed45de6e"
+   ],
+   "notas": [
+    "d227e4e511a9",
+    "2a6f2c4b0044",
+    "a6b8294f4307",
+    "88d59333c8b0",
+    "2322adb98463"
+   ],
+   "ultimo": "a6b8294f4307",
+   "hecho_nuevo": "2026-12-30T20:36:00+00:00"
+  },
+  {
+   "id": "rio-lujan",
+   "seccion": "otros",
+   "seccion_nombre": "Policiales",
+   "titulo": "La madre de Facundo Herrera pide medidas en el río Luján; la autopsia preliminar indica que murió ahogado",
+   "rotulo": "Facundo Herrera, río Luján, yate",
+   "incluye": "rio lujan|facundo herrera",
+   "horas": 66,
+   "ultimo": "ee62ab005aae",
+   "por_que": "La autopsia ya estaba en la edición anterior; lo nuevo es el reclamo de la familia. Baja dos lugares. En el código está segundo, con el hallazgo del cuerpo.",
+   "correcciones": [
+    "vencido",
+    "orden",
+    "titulo"
+   ],
+   "notas": [
+    "ee62ab005aae"
+   ]
+  },
+  {
+   "id": "arquero-santos",
+   "seccion": "futbol",
+   "titulo": "La esposa del arquero del Santos contó que en la lancha de Búzios había apenas un chaleco salvavidas",
+   "rotulo": "Búzios, Diógenes Vinícius, Santos",
+   "incluye": "diogenes|arquero del? santos",
+   "horas": 26,
+   "ultimo": "7b4db3156c01",
+   "por_que": "El testimonio de la única sobreviviente de la familia salió a la noche. Va último porque pasó en Brasil y no cambia el día de nadie acá; el código lo tiene quinto, con el hallazgo del cuerpo.",
+   "correcciones": [
+    "vencido",
+    "orden",
+    "titulo"
+   ],
+   "hecho_nuevo": "2026-12-30T22:40:00+00:00",
+   "notas": [
+    "7b4db3156c01",
+    "5a8782701581"
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Crecida del Río de la Plata, hasta la madrugada del jueves",
+   "fecha": "2026-12-30",
+   "notas": [
+    "84d8be396882",
+    "9738af1636c9",
+    "001c52386536"
+   ]
+  },
+  {
+   "estado": "Mañana",
+   "quien": "Cortes en el centro por la carrera San Silvestre, hasta las 14",
+   "fecha": "2026-12-31",
+   "notas": [
+    "3b99caf28a71",
+    "6c676b28f602"
+   ]
+  },
+  {
+   "estado": "Mañana",
+   "quien": "Transporte y servicios de la Ciudad, con cambios por Año Nuevo",
+   "fecha": "2026-12-31",
+   "notas": [
+    "11d659ec8b50",
+    "3fd202ebba02",
+    "737d2742aec8",
+    "74150bff6aa2",
+    "64779b0b1cb9"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Suben el subte, los colectivos de CABA y Provincia y los peajes porteños",
+   "fecha": "2027-01-01",
+   "notas": [
+    "7808d68a374e",
+    "1815062751a3",
+    "943ef538ed1f",
+    "6bf4e9ad7142"
+   ]
+  },
+  {
+   "estado": "Vie 1/1",
+   "quien": "Peajes sin efectivo",
+   "fecha": "2027-01-01",
+   "notas": [
+    "89e0daef79aa",
+    "0c345a0737e0",
+    "211cddf998d8",
+    "41d5bb199dd9",
+    "6941c5230b76"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre, suspendido hasta el 9/2",
+   "fecha": "2027-01-04",
+   "notas": [
+    "8aeb7bccbbe9"
+   ]
+  },
+  {
+   "estado": "Mar 5/1",
+   "quien": "Más saldo negativo en la SUBE",
+   "fecha": "2027-01-05",
+   "notas": [
+    "98cfdb5d7abb",
+    "5cd3a57fe29a"
+   ]
+  }
+ ],
+ "afuera": [
+  [
+   "Jubilaciones y asignaciones",
+   "Primer suplente. La suba de 1,52% y el bono de $70.000 se conocieron a la madrugada y estuvieron en las dos ediciones anteriores; no hay novedad y se empieza a pagar el 11 de enero."
+  ],
+  [
+   "Industria en noviembre",
+   "Segundo suplente. Es el mismo informe del mediodía, sin datos nuevos."
+  ],
+  [
+   "Aniversario de Cromañón",
+   "La marcha a Once ya se hizo; sale también de los avisos."
+  ],
+  [
+   "Riesgo país",
+   "Cerró el año cerca de los 800 puntos, 40% arriba. Es un balance anual."
+  ],
+  [
+   "Milei y Zamora",
+   "Cuatro diarios. Un cruce por un video viejo, sin consecuencias."
+  ],
+  [
+   "Ola de calor en Jujuy y Salta",
+   "Las 37 muertes son de la semana de Navidad y lo cuentan pocos diarios, hoy sin cifras nuevas."
+  ],
+  [
+   "Coches nuevos para el Subte B",
+   "CABA firmó el crédito de US$145 millones. Un solo diario y sin fecha de llegada de los trenes."
+  ],
+  [
+   "Subsidios a la luz y el gas",
+   "El Gobierno mantiene en 2027 la bonificación del gas para hogares con subsidio. Dos diarios. Mirarlo en la próxima."
+  ],
+  [
+   "Crimen del chofer municipal en Mar del Plata",
+   "Se entregaron dos adolescentes. Fuera del AMBA."
+  ],
+  [
+   "Remolcador de Buquebus en Colonia",
+   "Murió el patrón; sin efecto informado en los cruces."
+  ],
+  [
+   "Lázaro Báez",
+   "Casación confirmó la prisión preventiva; no cambia su situación."
+  ],
+  [
+   "Estatuto del periodista",
+   "Ya son dos diarios. Le toca a un solo gremio."
+  ],
+  [
+   "Ruta 2",
+   "Hubo demoras por el vuelco de un camión en el km 297. Un diario, a la tarde, sin dato de si sigue."
+  ],
+  [
+   "Alcoholemia en Año Nuevo",
+   "Veinte puestos fijos en la Ciudad. No es un corte ni cambia horarios."
+  ]
+ ]
+}
