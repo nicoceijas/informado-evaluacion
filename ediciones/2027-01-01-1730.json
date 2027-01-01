@@ -1,0 +1,391 @@
+{
+ "corte": "2027-01-01T20:30:38+00:00",
+ "modo": "correccion",
+ "temas": [
+  {
+   "id": "tarjetas",
+   "seccion": "economia",
+   "titulo": "Hackeo a Prisma: los bancos reponen sin costo las tarjetas bloqueadas; no se sabe cuántos son los afectados",
+   "rotulo": "Tarjetas, ataque informático, reclamos",
+   "ultimo": "d03107691499",
+   "por_que": "Sigue primero: ocho diarios, seis notas desde el mediodía y toca las compras de hoy, con los bancos cerrados hasta el lunes. Cambia el título: Ámbito y La Nación dicen que la reposición es sin costo, y Diario Popular, que todavía no se conoce la cantidad de afectados ni qué información quedó expuesta. El plazo de diez días para responder un reclamo queda en las notas. El código lo tenía primero, pero contaba el ataque de ayer.",
+   "incluye": "prisma|tarjetas? .*(bloque|hacke|ciberataq)|hacke.*tarjeta|(uso|miles) de tarjetas",
+   "horas": 48,
+   "correcciones": [
+    "titulo"
+   ]
+  },
+  {
+   "id": "aumentos",
+   "seccion": "economia",
+   "titulo": "Desde hoy el subte y los colectivos porteños cuestan 3,5% más; los colectivos de la Provincia suben el lunes 4",
+   "rotulo": "Subte, colectivos, luz, gas, aumentos",
+   "ultimo": "a355a20d488d",
+   "por_que": "Es bolsillo de casi todo el AMBA (regla 4). Corrige un error de las ediciones de hoy, que daban por aumentados los colectivos de la Provincia: Ámbito dice que esa suba rige desde el 4 de enero y La Nación, que se aplica en los primeros días del mes. Las líneas nacionales no cambian. La luz, que sin subsidio baja, y el gas, que sube, quedan en las notas. El código lo tenía partido en los puestos 4 y 32 y no aclaraba las fechas. No lleva «hecho nuevo» porque estaba anunciado.",
+   "incluye": "\\bsube\\b.*(saldo|plastico|tarjeta)|tarjeta sube|aument.*(colectivo|subte|transporte)|(subte|colectivos?|transporte).*(aument|suba|suben|tarifas)|sube en enero|luz y gas|gas y luz|gas sera mas caro|tarifas con descuentos",
+   "excluye": "ushuaia|aaeta|montevideo|brasil|bitcoin|arequipa|metrogas|angel gallardo|linea b|femicidios|peajes sin|chau efectivo|cambios en los peajes|dejan de cobrar",
+   "horas": 72,
+   "correcciones": [
+    "repetido",
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "peajes",
+   "seccion": "ciudad",
+   "titulo": "Los peajes de rutas y autopistas nacionales ya no aceptan efectivo; camino a la Costa bonaerense, todavía sí",
+   "rotulo": "Peajes, TelePASE, Costa Atlántica",
+   "ultimo": "f43072370ef1",
+   "por_que": "Rige desde hoy y afecta a quien viaja o vuelve en el fin de semana largo. Lo cuentan seis diarios; la nota nueva, de Ámbito, explica cómo pagar. El hecho es el mismo que a la mañana, así que no lleva «hecho nuevo». La excepción de la Costa es de Infobae: las rutas a los destinos turísticos bonaerenses conservan las cabinas manuales. El código lo tenía en el puesto 15.",
+   "incluye": "peajes?\\b.*efectivo|efectivo.*peaje",
+   "horas": 96,
+   "correcciones": [
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "cuba",
+   "seccion": "internacionales",
+   "titulo": "Raúl Castro llamó a la unidad en su primer mensaje tras el bombardeo; Trump no descarta más ataques a Cuba",
+   "rotulo": "Cuba, Estados Unidos, Trump",
+   "ultimo": "f1cf6334158e",
+   "por_que": "Es el tema internacional con más espacio, y Página/12 lo tiene primero en su portada. Ahora encabeza Raúl Castro: su mensaje pasó de uno a tres diarios. De la tarde es también que Cuba admite que fabricaba drones, con la CIA negando que fueran un peligro, pero por ahora lo cuenta solo Clarín. El domingo asume el nuevo Congreso de Estados Unidos, que busca limitar a Trump. El código lo tenía partido en seis temas y titulaba con la ruptura de relaciones, que es anterior.",
+   "incluye": "\\bcuba\\b|cubanos?\\b|diaz-canel",
+   "excluye": "dolar hoy|folklore|iran|hackearon|aguile|cantante|milei cambio|otro amo|patria grande|primera persona|hipocresia|sin escuchar|mitos|de caracas|2026 fue un ano bisagra|cuba de pie|sobre la precision|mercado cambia|panorama|messi|milei|^cuba$|alternativa a la intervencion|es una amenaza para|lo que bombardean|vietnamita|solo buenas noticias|gonzalez calvo|por que ahora|bayly|feinmann|que produce|aparato represor|lider al que podia|efecto cuba|bombas de donald|otro aniversario",
+   "horas": 40,
+   "correcciones": [
+    "repetido",
+    "vencido",
+    "titulo"
+   ],
+   "hecho_nuevo": "2027-01-01T12:03:02+00:00"
+  },
+  {
+   "id": "obras-transporte",
+   "seccion": "ciudad",
+   "titulo": "Desde el lunes no corre el tren Mitre a Tigre, hasta el 9 de febrero, y cierra Ángel Gallardo, del subte B",
+   "rotulo": "Subte B, tren Mitre, obras",
+   "ultimo": "217430761053",
+   "por_que": "Sube tres puestos: faltan dos días y cambia el viaje de mucha gente (regla 4). Ángel Gallardo tiene dos notas nuevas, de La Nación y Perfil, y cierra unos tres meses. El ramal Tigre lleva 39.000 pasajeros por día; lo cuenta solo La Nación, en notas del 28 y 29 de diciembre. El código tenía la estación en el puesto 19 y no tenía el tren.",
+   "incluye": "angel gallardo|cierra una estacion de la linea b",
+   "notas": [
+    "8aeb7bccbbe9",
+    "83bede353714"
+   ],
+   "horas": 60,
+   "correcciones": [
+    "faltaba",
+    "orden",
+    "titulo"
+   ]
+  },
+  {
+   "id": "policia",
+   "seccion": "ciudad",
+   "titulo": "Mataron a un policía de la Ciudad que estaba de franco, en un intento de robo en La Matanza: dos detenidos",
+   "rotulo": "La Matanza, policía de la Ciudad, robo",
+   "ultimo": "c414803eee74",
+   "hecho_nuevo": "2027-01-01T15:17:20+00:00",
+   "incluye": "policia de la ciudad.*(matanza|san justo|casanova)|(matanza|san justo|casanova).*policia de la ciudad",
+   "horas": 24,
+   "correcciones": [
+    "orden",
+    "repetido",
+    "titulo"
+   ],
+   "por_que": "Entra hoy: a la mañana estaba solo en Clarín y ya lo cuentan seis diarios. Fue en la noche del 31; lo de hoy son las detenciones, que dan cuatro diarios. No hay condena, y el título no dice que los detenidos sean los autores. El lugar va como La Matanza porque los diarios no coinciden entre San Justo e Isidro Casanova. El código lo tenía en dos temas, uno de ellos mezclado con otros robos."
+  },
+  {
+   "id": "villarruel",
+   "seccion": "politica",
+   "titulo": "Milei, sin nombrar a Villarruel, habló de «una cómplice» de un intento de golpe; ella alude a una candidatura",
+   "rotulo": "Villarruel, Milei, candidatura",
+   "ultimo": "e81ce18f77fa",
+   "hecho_nuevo": "2027-01-01T16:29:45+00:00",
+   "incluye": "villarruel",
+   "excluye": "dietas|senadores|milani|irrelevancia",
+   "horas": 48,
+   "correcciones": [
+    "titulo"
+   ],
+   "por_que": "Era el primer suplente y vuelve porque hay respuesta: La Nación y Clarín cuentan que Milei acusó a «una cómplice» de ayudar en 2025 a lo que llama un intento de golpe de Estado del kirchnerismo. Es una acusación suya, y el título dice que no la nombró. Ella había publicado un mensaje sobre la angustia laboral y, según Perfil, aludió por primera vez a una postulación. El código titulaba con el mensaje y no con la respuesta."
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "titulo": "El Paraná sigue creciendo y Rosario podría entrar en situación de evacuación; en Corrientes, el río baja",
+   "rotulo": "Inundaciones, Litoral, Corrientes",
+   "ultimo": "07f65f099fad",
+   "por_que": "La novedad es Rosario: Infobae dice, con estimaciones oficiales, que el río seguirá en ascenso y que la ciudad podría llegar a esa situación en los próximos días. Es un pronóstico de un solo diario y el título va en condicional. La baja en Corrientes es de Ámbito, de la mañana. El código titulaba con la crecida en Corrientes, que ya cambió.",
+   "seccion_nombre": "El país",
+   "incluye": "inundaciones|crecida del rio parana|gualeguaychu|arrastrado por la crecida|rio parana|concordia|superni",
+   "excluye": "rio de la plata|uruguay por|himalaya|descarga|san isidro|fondo hidrico|paraguay ordeno|cachemira|hielo|amba|nietos|zamora|termal|bugatti|perros",
+   "horas": 40,
+   "correcciones": [
+    "vencido",
+    "titulo"
+   ],
+   "hecho_nuevo": "2027-01-01T16:00:57+00:00"
+  },
+  {
+   "id": "milei",
+   "seccion": "politica",
+   "titulo": "Milei dijo que ganará las elecciones sin «plan platita» y que la economía puede crecer hasta 8% anual",
+   "rotulo": "Milei, elecciones 2027, economía",
+   "ultimo": "d7df1bcd12ca",
+   "por_que": "Baja cuatro puestos: lo dijo de madrugada y desde el mediodía no hay nada nuevo. Sigue porque lo cuentan siete diarios. Son dichos y proyecciones suyas, y el título lo aclara. También están acá su mensaje de fin de año y el brindis en Olivos, que el código tenía en otros tres temas.",
+   "incluye": "milei.*(streaming|plan platita|mensaje de (fin de ano|ano nuevo))|mensaje de (fin de ano|ano nuevo).*milei|plan platita|recuperacion llegue|milei brindo|milei recibio el 2027",
+   "excluye": "villarruel|papa|river|xi jinping|zamora|almada|retegui",
+   "horas": 36,
+   "correcciones": [
+    "repetido",
+    "orden"
+   ]
+  },
+  {
+   "id": "balance",
+   "seccion": "ciudad",
+   "titulo": "Año Nuevo en la Ciudad: al menos 26 heridos por los festejos y más alcoholemias positivas que en Navidad",
+   "rotulo": "Año Nuevo, heridos, alcoholemia",
+   "ultimo": "d325b14b564f",
+   "por_que": "Baja porque el balance es de la mañana. Se suma Ámbito, con otro número de alcoholemias: ya hay tres (44, 54 y 58), y por eso el título dice solo lo que coincide en Ámbito, Infobae y Perfil, que fueron más que en Navidad. De los 26 heridos, 20 tienen lesiones en los ojos. El código tenía las alcoholemias, mezcladas con Rosario, y no los heridos.",
+   "notas": [
+    "c8b504512144",
+    "fe95035b2a31",
+    "3859bbcc925f",
+    "adbd5cd70fea",
+    "8758cf6d8a43",
+    "337ebd8b1d45",
+    "af7be8117e1f",
+    "d325b14b564f",
+    "0fdca169fbf3"
+   ],
+   "correcciones": [
+    "faltaba",
+    "titulo"
+   ]
+  },
+  {
+   "id": "retenciones",
+   "seccion": "economia",
+   "titulo": "Empezó la baja de retenciones: mensual para la soja, trimestral para maíz y sorgo, semestral para girasol",
+   "rotulo": "Retenciones, campo, exportaciones",
+   "ultimo": "f2663ee7c63b",
+   "por_que": "Rige desde hoy y lo cuentan cuatro diarios. Cambia el título: el ritmo de la baja, que detalla Perfil a la tarde, dice mejor qué pasa ahora que el costo fiscal, que es una estimación de más de US$1.600 millones en dos años. Va abajo porque le toca directamente a un solo sector. El código titulaba en futuro algo que ya rige.",
+   "incluye": "retenciones",
+   "excluye": "tapia|trump hablo|vacas vivas|menos impuestos",
+   "horas": 72,
+   "correcciones": [
+    "titulo"
+   ]
+  },
+  {
+   "id": "adorni",
+   "seccion": "politica",
+   "titulo": "Adorni pidió permiso para vender un departamento inhibido por la Justicia; el juez lo analizará desde el lunes",
+   "rotulo": "Manuel Adorni, Justicia, departamento",
+   "ultimo": "b8a5c164d749",
+   "por_que": "Cierra la lista. Hoy lo cuenta Página/12, sin datos nuevos; queda porque tiene una fecha por delante, el lunes, y cinco diarios. Que la fiscal quiere indagarlo por presunta evasión lo cuenta solo La Nación y queda en las notas. No hay condena. El código titulaba con la inhibición de bienes, que es anterior.",
+   "incluye": "adorni",
+   "horas": 60,
+   "correcciones": [
+    "vencido",
+    "titulo"
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Feriado: transporte con horarios reducidos",
+   "fecha": "2027-01-01",
+   "notas": [
+    "5f3ee4218a24",
+    "91dfe67c0e30",
+    "78d68faa8913",
+    "490f48848823"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Ciudad: no sacar la basura; la recolección se normaliza el sábado",
+   "fecha": "2027-01-01",
+   "notas": [
+    "062d451f19b8"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Suben 3,5% el subte y los colectivos porteños",
+   "fecha": "2027-01-01",
+   "notas": [
+    "a355a20d488d",
+    "a82adafb0340",
+    "fdb011062557"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Peajes sin efectivo en rutas y autopistas nacionales; a la Costa siguen las cabinas manuales",
+   "fecha": "2027-01-01",
+   "notas": [
+    "f43072370ef1",
+    "912a618ff26e",
+    "211cddf998d8",
+    "565290cb3882",
+    "2196656f74b7"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Nuevas tarifas de luz y gas",
+   "fecha": "2027-01-01",
+   "notas": [
+    "76f6b79252a6",
+    "93440c3fe47d",
+    "4b3b9778d324",
+    "65522b342860"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Suben los colectivos de la Provincia",
+   "fecha": "2027-01-04",
+   "notas": [
+    "a355a20d488d",
+    "a82adafb0340"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre, suspendido hasta el 9/2",
+   "fecha": "2027-01-04",
+   "notas": [
+    "8aeb7bccbbe9",
+    "83bede353714"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Subte B, estación Ángel Gallardo cerrada por unos tres meses",
+   "fecha": "2027-01-04",
+   "notas": [
+    "217430761053",
+    "deb455dece30",
+    "3a42b2c5f8c9",
+    "02c6341ef655",
+    "6cc3dc5fea09"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Vuelven a abrir los bancos",
+   "fecha": "2027-01-04",
+   "notas": [
+    "2c0b6b2a8e01"
+   ]
+  },
+  {
+   "estado": "Mar 5/1",
+   "quien": "El saldo negativo de la SUBE sube a $2.000",
+   "fecha": "2027-01-05",
+   "notas": [
+    "05ded1f725d4",
+    "98cfdb5d7abb",
+    "5cd3a57fe29a"
+   ]
+  }
+ ],
+ "afuera": [
+  [
+   "Feriado y servicios de Año Nuevo",
+   "Sale: el día ya pasó y no hay notas nuevas. Lo que sigue sirviendo, la basura y la vuelta de los bancos el lunes, queda en «Antes de salir»."
+  ],
+  [
+   "Tiempo en la Ciudad",
+   "Sale: la máxima de 30 °C era de hoy. Para el fin de semana, El Cronista anuncia tormentas en siete provincias, sin bajada y sin decir cuáles."
+  ],
+  [
+   "Muerte de Arthur Sales",
+   "Primer suplente. El delantero brasileño del Mamelodi Sundowns murió tras un golpe en una práctica. Está en seis diarios, pero es un accidente sin consecuencias para el lector."
+  ],
+  [
+   "Dietas de los senadores",
+   "Segundo suplente. Cobran más de $13 millones en bruto desde este mes; lo cuentan La Nación e Infobae, y el aumento sale de un acuerdo de agosto."
+  ],
+  [
+   "Israel y Gaza",
+   "Al menos 19 muertos en bombardeos de Año Nuevo, según Clarín, el único que lo cuenta. Entra si se suman diarios."
+  ],
+  [
+   "Nuevo Congreso de Estados Unidos",
+   "Los demócratas asumen la mayoría el domingo. Por ahora, solo en Clarín; una de las notas va con Cuba."
+  ],
+  [
+   "Julio Garro, citado a indagatoria",
+   "El exintendente de La Plata, por loteos; es para el 19 de febrero y lo cuenta solo La Nación."
+  ],
+  [
+   "Muerte en Playa Grande, Mar del Plata",
+   "Un turista cayó de un murallón. Está en varios diarios, pero es un accidente en investigación."
+  ],
+  [
+   "Dos muertos en accidentes en La Plata",
+   "Diario Popular y Página/12; son hechos separados y en investigación."
+  ],
+  [
+   "Kicillof viaja a la asunción de Lula",
+   "Es el 5 de enero y lo cuentan dos diarios. Conviene volver cuando se acerque."
+  ],
+  [
+   "Trump e Irán",
+   "Dijo que «no hay nada inminente» sobre un ataque; sin novedades desde la mañana."
+  ],
+  [
+   "Aranceles de Estados Unidos a los autos canadienses",
+   "Hoy, solo en Ámbito; es incierto cuánto le llega a la Argentina."
+  ],
+  [
+   "Garantías de la Nación a deudas de diez provincias",
+   "Un balance de 2026, solo en La Nación."
+  ],
+  [
+   "PAMI y la validación digital de medicamentos",
+   "Sin notas nuevas desde ayer."
+  ],
+  [
+   "Encuestas electorales",
+   "Varias mediciones con resultados distintos; no hay un hecho."
+  ],
+  [
+   "Dólar y bandas de enero",
+   "Hoy no hay mercado; son cálculos del techo de la banda."
+  ],
+  [
+   "Jubilaciones y asignaciones",
+   "Calendarios de pago ya publicados; conviene volver cuando se acerque el cobro."
+  ],
+  [
+   "Renuncia de Pinedo al G20, llamada con Israel y vacaciones de Milei",
+   "Son de ayer, sin novedades."
+  ],
+  [
+   "Venta de autos 0 km, Metrogas y Aerolíneas",
+   "Balances y anuncios ya contados ayer."
+  ],
+  [
+   "Arquero del Santos",
+   "Hoy, el velatorio en Brasil; no cambia la noticia."
+  ],
+  [
+   "Paredes, Boca, River y el mercado de pases",
+   "Premio y rumores."
+  ],
+  [
+   "Efemérides, primeros bebés del año, festejos y horóscopos",
+   "Servicio repetido o color, sin un hecho."
+  ]
+ ]
+}
