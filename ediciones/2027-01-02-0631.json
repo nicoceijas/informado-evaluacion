@@ -1,0 +1,304 @@
+{
+ "corte": "2027-01-02T09:31:33+00:00",
+ "modo": "cero",
+ "temas": [
+  {
+   "id": "iran",
+   "seccion": "internacionales",
+   "titulo": "Estados Unidos e Israel atacaron Irán y apuntaron a su líder supremo, según Trump; Irán respondió con misiles",
+   "rotulo": "Irán, Estados Unidos, Israel",
+   "ultimo": "7209c24ab5e4",
+   "hecho_nuevo": "2027-01-02T04:21:00+00:00",
+   "por_que": "Es el tema con más espacio: lo cuentan ocho diarios y sigue en curso. El ataque fue ayer a la noche; de esta madrugada es que Trump dijo que el blanco era una reunión de Mojtaba Khamenei con altos mandos (Infobae y Clarín). No se sabe si sobrevivió, y por eso el título no lo dice. Que Irán también atacó bases de Estados Unidos en cuatro países del Golfo lo afirma la Guardia Revolucionaria y lo da solo Infobae, igual que la amenaza a los petroleros de las 6:29: quedan en las notas. Ámbito habla de un petróleo a US$100, pero es un pronóstico.",
+   "incluye": "\\biran\\b|irani|teheran|medio oriente|espacio aereo|khamenei|eisenkot",
+   "excluye": "basquet|cuba|gaza|democratas|importaciones|el campo, ante|elecciones|formula 1|alianza estrategica|\\b2027 (se|para)|claves de 2027|guerras de trump",
+   "horas": 14
+  },
+  {
+   "id": "tarjetas",
+   "seccion": "economia",
+   "titulo": "Hackeo a Prisma: los bancos reponen sin costo las tarjetas bloqueadas; no se sabe cuántos son los afectados",
+   "rotulo": "Tarjetas, ataque informático, reclamos",
+   "ultimo": "de2cc8565f93",
+   "por_que": "Toca las compras de todos los días y los bancos no abren hasta el lunes. Lo cuentan siete diarios. El único agregado de esta madrugada es una nota de Página/12 sin bajada, así que no lleva «hecho nuevo». La reposición sin costo es de Ámbito y La Nación; que no se conoce la cantidad exacta de afectados, de Diario Popular.",
+   "incluye": "prisma|tarjetas? .*(bloque|hacke|ciberataq)|hacke.*tarjeta|ciberataque a las tarjetas",
+   "horas": 48
+  },
+  {
+   "id": "aumentos",
+   "seccion": "economia",
+   "titulo": "El lunes suben los colectivos de la Provincia; en la Ciudad, el subte y los colectivos ya cuestan 3,5% más",
+   "rotulo": "Colectivos, subte, tarifas de enero",
+   "ultimo": "a355a20d488d",
+   "por_que": "Es bolsillo de casi todo el AMBA (regla 4) y falta la segunda parte, la del lunes 4, que por eso va primero en el título. El 3,5% está en La Nación y Diario Popular. Para la Provincia, el 4,2% es solo de Infobae y queda en las notas. Las líneas nacionales no cambian. No lleva «hecho nuevo» porque estaba anunciado.",
+   "incluye": "\\bsube\\b.*saldo|saldo.*\\bsube\\b|aument.*(colectivo|subte|transporte)|(subte|colectivos?|transporte).*(aument|suba|suben|tarifas)",
+   "excluye": "bitcoin|brasil|ushuaia|montevideo|arequipa|angel gallardo",
+   "horas": 72
+  },
+  {
+   "id": "obras-transporte",
+   "seccion": "ciudad",
+   "titulo": "Desde el lunes cierra Ángel Gallardo, del subte B, por tres meses, y el tren Mitre a Tigre, por 37 días",
+   "rotulo": "Subte B, tren Mitre, obras",
+   "ultimo": "217430761053",
+   "por_que": "Faltan dos días y cambia el viaje de mucha gente (regla 4). La estación la cuentan cinco diarios; con ella serían cinco las cerradas en la red, según Ámbito. El ramal Tigre se suspende del 4 de enero al 9 de febrero y lleva 39.000 pasajeros por día: lo cuenta solo La Nación, en notas del 28 y el 29 de diciembre.",
+   "incluye": "angel gallardo|cierra una estacion de la linea b",
+   "notas": [
+    "8aeb7bccbbe9",
+    "83bede353714"
+   ],
+   "horas": 60
+  },
+  {
+   "id": "inundaciones",
+   "seccion": "otros",
+   "seccion_nombre": "El país",
+   "titulo": "Rosario, en alerta por la crecida del Paraná; en Formosa, el río Paraguay superó el récord de 1983",
+   "rotulo": "Inundaciones, Rosario, Litoral",
+   "ultimo": "09b1585a6a0a",
+   "por_que": "Sigue abierto y avanza hacia el sur. El alerta en Rosario es de Clarín, esta mañana; Infobae decía ayer que la ciudad podría entrar en situación de evacuación. El récord del Paraguay, 10,85 metros, es de Perfil, que no dice qué día fue: por eso no lleva «hecho nuevo». Ámbito contaba ayer que ese río se había estabilizado. Los más de 23.000 son afectados en cinco provincias, no evacuados, y quedan en las notas.",
+   "incluye": "inundaciones|crecida del rio parana|crecida del parana|creciente del parana|baja el parana|corriente se lleva",
+   "excluye": "rio de la plata|uruguay por|ecuador|himalaya|bugatti|perros|termal|amba|arroyo",
+   "horas": 40
+  },
+  {
+   "id": "congreso-eeuu",
+   "seccion": "internacionales",
+   "titulo": "Los demócratas asumen mañana la mayoría en el Congreso de EE.UU. y prometen frenar la guerra con Irán",
+   "rotulo": "Estados Unidos, Congreso, demócratas",
+   "ultimo": "8b4b0331043f",
+   "por_que": "Es una fecha de mañana que puede cambiar los dos conflictos abiertos, Irán y Cuba. Va aparte del ataque porque es otro hecho. Que van a impulsar una ley para poner fin a la guerra es de La Nación, que suma que dos legisladores anunciaron un pedido de juicio político a Trump; Página/12 también lo cuenta. Es un anuncio, y queda en las notas.",
+   "incluye": "democratas.*(mayoria|control del congreso|destitu)|destitucion de trump|nuevo congreso|control del congreso|bernie sanders",
+   "excluye": "lanzaron",
+   "horas": 24
+  },
+  {
+   "id": "cuba",
+   "seccion": "internacionales",
+   "titulo": "Cuba admitió que fabrica drones, pero negó que sean una amenaza; Trump no descarta más ataques a la isla",
+   "rotulo": "Cuba, Estados Unidos, Trump",
+   "ultimo": "b6c0031f93e4",
+   "por_que": "Siete diarios y la discusión sigue abierta, pero Irán le sacó lugar y de hoy hay solo opinión, que no sumé. Lo de los drones es de Clarín y Página/12, ayer a la tarde; lo de Trump, de Ámbito, Perfil y Página/12. El informe de la CIA y el cruce entre el canciller Quirno y el ministro bonaerense Bianco quedan en las notas. No lleva «hecho nuevo» porque todo es de ayer.",
+   "incluye": "\\bcuba\\b|cubanos?\\b|diaz-canel",
+   "excluye": "dolar hoy|folklore|iran|hackearon|aguile|cantante|mercado cambia|efecto cuba|panorama|messi|milei|^cuba$|ecos y estruendos|mi propio tuit|cinco voces|guerras de trump|cuba en el corazon|futuro de cuba|liberacion sin libertad|tribunal de la historia|otro amo|patria grande|primera persona|hipocresia|sin escuchar|mitos|bisagra|cuba de pie|alternativa a la intervencion|es una amenaza para|lo que bombardean|vietnamita|solo buenas noticias|por que ahora|bayly|feinmann|que produce|aparato represor|lider al que podia|nuevo congreso|otro aniversario|parasitaria|manzano|gonzalez calvo|bombas de donald|sobre la precision|de caracas",
+   "horas": 30
+  },
+  {
+   "id": "peajes",
+   "seccion": "ciudad",
+   "titulo": "Los peajes de rutas y autopistas nacionales ya no aceptan efectivo; camino a la Costa bonaerense, todavía sí",
+   "rotulo": "Peajes, TelePASE, Costa Atlántica",
+   "ultimo": "211cddf998d8",
+   "por_que": "Rige desde ayer y le cambia el viaje a quien sale o vuelve en el fin de semana largo. Lo cuentan seis diarios. La excepción es de Infobae: las rutas a los destinos turísticos bonaerenses conservan las cabinas manuales. Va en la mitad de abajo porque el hecho es el de ayer.",
+   "incluye": "peajes?\\b.*efectivo|efectivo.*peaje|cambian los peajes",
+   "excluye": "aumentos",
+   "horas": 72
+  },
+  {
+   "id": "gaza",
+   "seccion": "internacionales",
+   "titulo": "Israel bombardeó Gaza en Año Nuevo: hay entre 14 y 20 palestinos muertos, según los distintos recuentos",
+   "rotulo": "Gaza, Israel, bombardeos",
+   "ultimo": "ac9ca63143c1",
+   "por_que": "Cinco diarios. Los números no coinciden: 14 en Ámbito y Diario Popular, 18 en Perfil, 19 en Clarín y 20 en Página/12, que es la nota más nueva; el título lo dice. Hay menores entre las víctimas. El Ejército israelí sostiene que apuntó a milicianos de Hamás y de otros grupos. Va aparte de Irán porque es un hecho anterior. Es de ayer: no lleva «hecho nuevo».",
+   "incluye": "\\bgaza\\b",
+   "excluye": "eisenkot, el sucesor",
+   "horas": 24
+  },
+  {
+   "id": "tiempo",
+   "seccion": "ciudad",
+   "titulo": "Hoy, sin lluvias y con 30 o 31 °C en la Ciudad; hay alertas por tormentas y viento en otras provincias",
+   "rotulo": "Tiempo, calor, alertas",
+   "ultimo": "23b6d1d42eed",
+   "por_que": "Sirve para armar el sábado y para quien viaja. La máxima es de 30 °C en La Nación y de 31 °C en Perfil, que agrega que no llueve y que hay ráfagas hacia la noche. Las alertas, naranja y amarilla, son del Servicio Meteorológico; las bajadas no dicen para qué provincias. Va abajo porque en el AMBA no cambia el día.",
+   "incluye": "clima en ciudad|alerta naranja y amarilla|fuertes tormentas el fin de semana",
+   "horas": 24
+  },
+  {
+   "id": "villarruel",
+   "seccion": "politica",
+   "titulo": "Villarruel habló de la angustia laboral; Milei, sin nombrarla, acusó a «una cómplice» de un intento de golpe",
+   "rotulo": "Villarruel, Milei, Año Nuevo",
+   "ultimo": "c8d1a6f5cfde",
+   "por_que": "La pelea sigue abierta y la cuentan cuatro diarios, con lugar en portada. El mensaje de ella es del 31 y lo resume Perfil; la respuesta de él es de ayer, en La Nación y Clarín. Lo del golpe es una acusación de Milei, y cada uno va con lo que dijo. Perfil agrega que ella aludió a una candidatura. De hoy hay solo una nota de Página/12 que repasa el cruce: no lleva «hecho nuevo».",
+   "incluye": "villarruel",
+   "excluye": "dietas|senadores|asuncion de lula",
+   "horas": 36
+  },
+  {
+   "id": "dietas",
+   "seccion": "politica",
+   "titulo": "Los senadores cobran desde enero más de $13 millones en bruto; Pichetto criticó la brecha con Diputados",
+   "rotulo": "Senadores, dietas, Congreso",
+   "ultimo": "82cae768fea9",
+   "por_que": "Cinco diarios, y Perfil lo tiene sexto en su portada. Es el último tramo de un acuerdo de agosto, por eso no lleva «hecho nuevo». La queja de Pichetto es lo más reciente, de anoche y de un solo diario. Las notas no traen cuánto cobran los diputados. Le ganó el último lugar a las retenciones, que tienen el mismo espacio pero llegan a un solo sector.",
+   "incluye": "dietas.*senador|senadores.*(dietas|cobra)",
+   "horas": 36
+  }
+ ],
+ "avisos": [
+  {
+   "estado": "Hoy",
+   "quien": "Peajes sin efectivo en rutas y autopistas nacionales; a la Costa siguen las cabinas manuales",
+   "fecha": "2027-01-02",
+   "notas": [
+    "211cddf998d8",
+    "f43072370ef1",
+    "912a618ff26e",
+    "565290cb3882",
+    "a39998c4821a"
+   ]
+  },
+  {
+   "estado": "Hoy",
+   "quien": "Ciudad: vuelve la recolección de basura",
+   "fecha": "2027-01-02",
+   "notas": [
+    "062d451f19b8"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Suben los colectivos de la Provincia",
+   "fecha": "2027-01-04",
+   "notas": [
+    "a355a20d488d",
+    "a82adafb0340"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Tren Mitre, ramal Tigre, suspendido hasta el 9/2",
+   "fecha": "2027-01-04",
+   "notas": [
+    "8aeb7bccbbe9",
+    "83bede353714"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Subte B, estación Ángel Gallardo cerrada por unos tres meses",
+   "fecha": "2027-01-04",
+   "notas": [
+    "217430761053",
+    "deb455dece30",
+    "3a42b2c5f8c9",
+    "02c6341ef655",
+    "6cc3dc5fea09"
+   ]
+  },
+  {
+   "estado": "Lun 4/1",
+   "quien": "Vuelven a abrir los bancos",
+   "fecha": "2027-01-04",
+   "notas": [
+    "2c0b6b2a8e01"
+   ]
+  },
+  {
+   "estado": "Mar 5/1",
+   "quien": "El saldo negativo de la SUBE sube a $2.000",
+   "fecha": "2027-01-05",
+   "notas": [
+    "05ded1f725d4",
+    "98cfdb5d7abb",
+    "5cd3a57fe29a"
+   ]
+  }
+ ],
+ "afuera": [
+  [
+   "Retenciones",
+   "Primer suplente. Rigen desde ayer y las cuentan cinco diarios; de hoy hay solo una nota de Página/12 sin bajada, y llegan a un solo sector."
+  ],
+  [
+   "Policía de la Ciudad asesinado en La Matanza",
+   "Segundo suplente. Fue el 31 y las dos detenciones son de ayer; no hay un hecho nuevo."
+  ],
+  [
+   "Menos empleadores",
+   "Tercer suplente. Ámbito y Perfil hablan de unos 32.000 menos, pero uno los cuenta en 2026 y el otro en tres años: conviene esperar a que coincidan."
+  ],
+  [
+   "Petróleo y mercados por Irán",
+   "Hoy no hay mercado; lo del barril a US$100 es un pronóstico. Conviene mirarlo el lunes."
+  ],
+  [
+   "Recomendación de no viajar a Medio Oriente",
+   "Es de la Cancillería, en tres diarios; va en las notas de Irán."
+  ],
+  [
+   "Encuestas electorales",
+   "Varias mediciones con resultados distintos; no hay un hecho."
+  ],
+  [
+   "Milei y el año electoral",
+   "El streaming fue en la madrugada del 1; lo de hoy son repasos, análisis y el saludo a Rosemblat."
+  ],
+  [
+   "PASO y reelecciones en la Provincia",
+   "Tres diarios lo repasan, pero no hay acuerdo ni novedad; según Perfil se retoma en febrero."
+  ],
+  [
+   "Causa AFA",
+   "La Cámara apartó a Tofoni como querellante. Son cuatro diarios, pero la decisión es del 31."
+  ],
+  [
+   "Permiso de Adorni para vender un departamento",
+   "De hoy, solo una nota de Página/12 con lo ya sabido. Tiene que volver el lunes, cuando el juez empiece a analizarlo."
+  ],
+  [
+   "Nueve contadores a indagatoria por el dólar blue",
+   "La Nación y Página/12; sin fecha en las bajadas."
+  ],
+  [
+   "Julio Garro, citado a indagatoria",
+   "Es para el 19 de febrero; La Nación y Perfil."
+  ],
+  [
+   "Incendio en el lago Huechulafquen",
+   "Clarín y Perfil, de esta madrugada. Entra si crece."
+  ],
+  [
+   "Multas de tránsito en la Provincia",
+   "Suben 1,2% en enero y febrero; solo Infobae."
+  ],
+  [
+   "Streaming de Canal 7",
+   "Clarín dice que se suspendió la programación y que se evalúa el cierre; un solo diario, sin bajada."
+  ],
+  [
+   "Tratados con Estados Unidos en el Senado",
+   "Infobae cuenta un posible vicio legislativo, según fuentes de la oposición; es una hipótesis."
+  ],
+  [
+   "Aranceles a los autos canadienses",
+   "Sin novedades desde ayer a la tarde."
+  ],
+  [
+   "Bombardeo en Colombia, avalancha en Cachemira y otras tragedias afuera",
+   "Un diario o dos cada una, sin consecuencias para el lector."
+  ],
+  [
+   "Kicillof viaja a la asunción de Lula",
+   "Es el 5 de enero; conviene volver cuando se acerque."
+  ],
+  [
+   "PAMI y la validación digital de medicamentos",
+   "Rige desde ayer y no hay notas nuevas."
+  ],
+  [
+   "Muerte en Playa Grande, accidentes y femicidio en Santa Fe",
+   "Hechos de ayer en investigación, sin novedades."
+  ],
+  [
+   "Boca, River y el mercado de pases",
+   "Vuelta a los entrenamientos y rumores."
+  ],
+  [
+   "Cotizaciones, efemérides, calendarios y horóscopos",
+   "Servicio repetido, sin un hecho."
+  ]
+ ]
+}
